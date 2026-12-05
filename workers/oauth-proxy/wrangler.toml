@@ -1,0 +1,7 @@
+name = "cricpulse-oauth-proxy"
+main = "src/index.ts"
+compatibility_date = "2026-12-04"
+
+# Secrets are set with `wrangler secret put` — never put them in this file:
+#   wrangler secret put GITHUB_OAUTH_CLIENT_ID
+#   wrangler secret put GITHUB_OAUTH_CLIENT_SECRET

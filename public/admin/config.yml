@@ -1,0 +1,128 @@
+# CricPulse — Decap CMS configuration
+# Content lives as Markdown in /content. Publishing commits to GitHub and
+# Cloudflare Pages redeploys automatically. No database, no paid service.
+
+backend:
+  name: github
+  # TODO: set to the real repo once created, e.g. nadeem-dev03/cricpulse
+  repo: nadeem-dev03/cricpulse
+  branch: main
+  # OAuth proxy (Cloudflare Worker) — set after deploying workers/oauth-proxy.
+  # The proxy exchanges the GitHub code for a token; the client secret lives
+  # ONLY as a Worker secret, never in this file or the repo.
+  auth_endpoint: https://cricpulse-oauth-proxy.YOUR_SUBDOMAIN.workers.dev/auth
+  base_url: https://api.github.com
+
+# Files uploaded through the CMS (featured images) land here in the repo.
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+# Publish workflow: Draft -> In Review -> Ready -> Publish.
+publish_mode: editorial_workflow
+
+site_url: https://www.cricpulsenews.com
+display_url: https://www.cricpulsenews.com
+logo_url: /images/logo.png
+
+collections:
+  - name: "news"
+    label: "News"
+    folder: "content/news"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", required: false, hint: "Lowercase, hyphens only. Leave blank to use the filename." }
+      - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
+      - { label: "Excerpt", name: "excerpt", widget: "text", hint: "1–2 sentences, shown on cards and in search results (max ~160 characters)." }
+      - { label: "Featured image", name: "image", widget: "image", required: false }
+      - { label: "Image alt text", name: "imageAlt", widget: "string", required: false }
+      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Featured on homepage", name: "featured", widget: "boolean", default: false, required: false }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "SEO title", name: "seoTitle", widget: "string", required: false, hint: "Defaults to the title. Keep under 60 characters." }
+      - { label: "SEO description", name: "seoDescription", widget: "text", required: false, hint: "Defaults to the excerpt. Keep under 160 characters." }
+      - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false, hint: "Every fact in the article must trace to a source listed here." }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "matches"
+    label: "Match Reports"
+    folder: "content/matches"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", required: false }
+      - { label: "Match date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
+      - { label: "Excerpt", name: "excerpt", widget: "text" }
+      - { label: "Featured image", name: "image", widget: "image", required: false }
+      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "guides"
+    label: "Guides"
+    folder: "content/guides"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", required: false }
+      - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
+      - { label: "Excerpt", name: "excerpt", widget: "text" }
+      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "players"
+    label: "Player Profiles"
+    folder: "content/players"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Player name (as title)", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", required: false }
+      - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
+      - { label: "Excerpt", name: "excerpt", widget: "text", hint: "One-line career summary." }
+      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "teams"
+    label: "Teams"
+    folder: "content/teams"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Team name (as title)", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", required: false }
+      - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
+      - { label: "Excerpt", name: "excerpt", widget: "text" }
+      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - name: "records"
+    label: "Records"
+    folder: "content/records"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Record title", name: "title", widget: "string" }
+      - { label: "Slug", name: "slug", widget: "string", required: false }
+      - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
+      - { label: "Excerpt", name: "excerpt", widget: "text" }
+      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Tags", name: "tags", widget: "list", required: false }
+      - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
