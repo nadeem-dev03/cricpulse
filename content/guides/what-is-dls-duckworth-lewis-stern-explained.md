@@ -6,7 +6,7 @@ excerpt: "Rain stopped play — so why did the target change? The Duckworth-Lewi
 image: "/images/lords.jpg"
 imageAlt: "Lord's Cricket Ground"
 imageCredit: "Jguk, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["guides", "dls", "rain", "rules", "odi", "t20"]
 seoTitle: "What Is DLS? Duckworth-Lewis-Stern Method Explained Simply"
 seoDescription: "The DLS method explained in plain English: how rain-affected ODI and T20 targets are recalculated, and what 'par score' means."

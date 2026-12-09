@@ -3,7 +3,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `Privacy Policy | ${SITE.name}`,
-  description: "CricPulse Privacy Policy — what data we collect and how we use it.",
+  description: "WC Stats Pro Privacy Policy — what data we collect and how we use it.",
   alternates: { canonical: `${SITE.url}/privacy-policy/` },
 };
 
@@ -12,7 +12,7 @@ export default function Page() {
     <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
       <h1 className="font-display text-3d-light text-3xl tracking-wide text-navy-900">Privacy Policy</h1>
       <div className="article-body mt-6"><p><em>Last updated: 4 December 2026.</em></p>
-<p>CricPulse respects your privacy. This page explains what data this website collects and how it is used.</p>
+<p>WC Stats Pro respects your privacy. This page explains what data this website collects and how it is used.</p>
 <h2>Data we collect</h2>
 <ul>
 <li><strong>Analytics:</strong> we use privacy-friendly analytics (Cloudflare Web Analytics) to understand which pages are visited. This does not use cookies and does not identify individual visitors.</li>
@@ -26,7 +26,7 @@ export default function Page() {
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be published on this page with a new date.</p>
 <h2>Contact</h2>
-<p>Questions about this policy: editor@cricpulsenews.com.</p></div>
+<p>Questions about this policy: editor@wcstatspro.com.</p></div>
     </div>
   );
 }

@@ -7,7 +7,7 @@ excerpt: "Twelve points for a win, four for a draw — but the table is decided 
 image: "/images/test-match.jpg"
 imageAlt: "Test match action, India vs Pakistan"
 imageCredit: "Powru, CC BY-SA 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["guides", "wtc", "test"]
 sources:

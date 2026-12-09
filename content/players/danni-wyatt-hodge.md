@@ -9,7 +9,7 @@ excerpt: "Danni Wyatt-Hodge scored 302 runs at the 2026 Women's T20 World Cup â€
 image: "/images/womens-batting.jpg"
 imageAlt: "Belinda Clark batting for Australia Women vs India"
 imageCredit: "University of Sydney Archives, CC BY 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["danni wyatt-hodge", "england", "women's t20 world cup", "opener"]
 seoTitle: "Danni Wyatt-Hodge profile: 302 runs and the 2026 Women's T20 World Cup"

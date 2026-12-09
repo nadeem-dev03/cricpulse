@@ -6,7 +6,7 @@ excerpt: "Runs, balls, strike rate, bowling figures, fall of wickets — a plain
 image: "/images/pitch.jpg"
 imageAlt: "A cricket pitch"
 imageCredit: "BatAndBall, CC BY-SA 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["guides", "scorecard", "basics"]
 sources:

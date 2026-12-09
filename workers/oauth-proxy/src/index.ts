@@ -1,5 +1,5 @@
 /**
- * CricPulse OAuth proxy — lets Decap CMS sign editors in with GitHub.
+ * WC Stats Pro OAuth proxy — lets Decap CMS sign editors in with GitHub.
  *
  * Flow:
  *   1. Decap CMS (/admin) opens <worker>/auth
@@ -14,11 +14,11 @@
  *   (`wrangler secret put GITHUB_OAUTH_CLIENT_SECRET`). It is never in this
  *   file, never in the repo, and never sent to the browser.
  * - The access token is only ever posted to the window that opened the popup
- *   (the CricPulse /admin page). It is not stored, logged or cached.
+ *   (the WC Stats Pro /admin page). It is not stored, logged or cached.
  * - The token grants whatever access the signed-in GitHub user has to the
  *   repo. Only the repo owner/collaborators can publish — a random visitor
  *   who completes the flow gets a token for THEIR OWN GitHub account, which
- *   has no access to the CricPulse repo.
+ *   has no access to the WC Stats Pro repo.
  * - Create the GitHub OAuth app under the repo owner's account (not a
  *   stranger's). Set its Authorization callback URL to
  *   https://<this-worker>/callback
@@ -99,7 +99,7 @@ export default {
     }
 
     return new Response(
-      "CricPulse OAuth proxy. Use /auth to sign in via GitHub.",
+      "WC Stats Pro OAuth proxy. Use /auth to sign in via GitHub.",
       { status: 200 }
     );
   },

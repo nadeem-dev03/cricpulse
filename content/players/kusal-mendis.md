@@ -9,7 +9,7 @@ excerpt: "From a 176 against Australia as a 21-year-old to captaining Sri Lanka 
 image: "/images/wicketkeeper.jpg"
 imageAlt: "Wicketkeeper in action"
 imageCredit: "GWO, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["kusal mendis", "sri lanka", "captain", "india tour"]
 seoTitle: "Kusal Mendis profile: career, centuries and Sri Lanka captaincy"

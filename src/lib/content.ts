@@ -83,7 +83,7 @@ export function getArticle(type: ContentType, slug: string): Article | null {
     country: data.country as string | undefined,
     basedIn: data.basedIn as string | undefined,
     league: data.league as string | undefined,
-    author: (data.author as string) ?? "CricPulse Editorial Team",
+    author: (data.author as string) ?? "WC Stats Pro Editorial Team",
     featured: Boolean(data.featured),
     tags: (data.tags as string[] | undefined) ?? [],
     seoTitle: data.seoTitle as string | undefined,

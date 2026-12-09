@@ -6,7 +6,7 @@ excerpt: "Slip, gully, point, cover, mid-off, fine leg, third man — what each 
 image: "/images/fielding-catch.jpg"
 imageAlt: "Fielder attempting a catch"
 imageCredit: "Anthony O'Neil, CC BY-SA 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["guides", "fielding", "basics"]
 sources:

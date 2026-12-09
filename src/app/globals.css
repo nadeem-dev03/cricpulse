@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* CricPulse brand: clean white, dark navy, emerald green */
+  /* WC Stats Pro brand: clean white, dark navy, emerald green */
   --color-navy-950: #061a30;
   --color-navy-900: #0a2540;
   --color-navy-800: #103154;

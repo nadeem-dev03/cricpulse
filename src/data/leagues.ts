@@ -74,7 +74,7 @@ export interface LeagueEntry {
   };
   /** Existing news hub slug for cross-linking (ipl, psl, bbl, cpl, wpl, icc). */
   hubSlug?: string;
-  /** Article tags used to find related CricPulse news. */
+  /** Article tags used to find related WC Stats Pro news. */
   relatedTags: string[];
 }
 
@@ -322,7 +322,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Royal Challengers Bengaluru", year: "2025" },
     description:
-      "The Indian Premier League is the world's biggest Twenty20 league, run by the BCCI since 2008. Ten franchises play a two-month season every March to May, with an auction that draws the best players from every cricket nation. Matches fill stadiums of 50,000-plus and the league's broadcast rights are among the richest in world sport. The 2025 season ended with Royal Challengers Bengaluru lifting their first title. CricPulse covers the IPL with original news, auction updates and match reports — all verified against official sources.",
+      "The Indian Premier League is the world's biggest Twenty20 league, run by the BCCI since 2008. Ten franchises play a two-month season every March to May, with an auction that draws the best players from every cricket nation. Matches fill stadiums of 50,000-plus and the league's broadcast rights are among the richest in world sport. The 2025 season ended with Royal Challengers Bengaluru lifting their first title. WC Stats Pro covers the IPL with original news, auction updates and match reports — all verified against official sources.",
     image: "/images/modern/px-36230651.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-36230651.jpg"],
     officialWebsite: "https://www.iplt20.com",
@@ -354,7 +354,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Mumbai Indians", year: "2025" },
     description:
-      "The Women's Premier League is India's franchise Twenty20 competition for women, launched by the BCCI in 2023. Five teams contest a short, sharp season each February and March, and the league has quickly become the richest women's cricket competition in the world, attracting the biggest names in the women's game. Mumbai Indians won the 2025 title. CricPulse covers the WPL with original news and match reports, verified against official sources.",
+      "The Women's Premier League is India's franchise Twenty20 competition for women, launched by the BCCI in 2023. Five teams contest a short, sharp season each February and March, and the league has quickly become the richest women's cricket competition in the world, attracting the biggest names in the women's game. Mumbai Indians won the 2025 title. WC Stats Pro covers the WPL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-13509971.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-13509971.jpg"],
     officialWebsite: "https://www.wplt20.com",
@@ -388,7 +388,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Lahore Qalandars", year: "2025" },
     description:
-      "The Pakistan Super League is Pakistan's premier Twenty20 competition, run by the PCB since 2016. Six franchises play each February and March, with matches split between Lahore, Karachi, Rawalpindi and Multan, and the league is known for fast bowling, late drama and some of the loudest crowds in the game. Lahore Qalandars won the 2025 title, their third. CricPulse covers the PSL with original news and match reports, verified against official sources.",
+      "The Pakistan Super League is Pakistan's premier Twenty20 competition, run by the PCB since 2016. Six franchises play each February and March, with matches split between Lahore, Karachi, Rawalpindi and Multan, and the league is known for fast bowling, late drama and some of the loudest crowds in the game. Lahore Qalandars won the 2025 title, their third. WC Stats Pro covers the PSL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-29949985.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-29949985.jpg"],
     officialWebsite: "https://psl-t20.com",
@@ -422,7 +422,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Hobart Hurricanes", year: "2024–25" },
     description:
-      "The Big Bash League is Australia's Twenty20 competition, run by Cricket Australia since 2011. Eight city teams play across the summer holidays in December and January, in front of big family crowds, with the league famous for its entertainment, mic'd-up players and festival atmosphere. Hobart Hurricanes won the 2024-25 title, their first. CricPulse covers the BBL with original news and match reports, verified against official sources.",
+      "The Big Bash League is Australia's Twenty20 competition, run by Cricket Australia since 2011. Eight city teams play across the summer holidays in December and January, in front of big family crowds, with the league famous for its entertainment, mic'd-up players and festival atmosphere. Hobart Hurricanes won the 2024-25 title, their first. WC Stats Pro covers the BBL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-29949985.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-29949985.jpg"],
     officialWebsite: "https://www.bigbash.com.au",
@@ -456,7 +456,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Melbourne Renegades", year: "2024–25" },
     description:
-      "The Women's Big Bash League is Australia's Twenty20 competition for women, run by Cricket Australia since 2015. Eight teams — the women's sides of the BBL clubs — play from October to December, and the WBBL has been a driving force behind the professionalisation of women's cricket worldwide. Melbourne Renegades won the 2024-25 title. CricPulse covers the WBBL with original news and match reports, verified against official sources.",
+      "The Women's Big Bash League is Australia's Twenty20 competition for women, run by Cricket Australia since 2015. Eight teams — the women's sides of the BBL clubs — play from October to December, and the WBBL has been a driving force behind the professionalisation of women's cricket worldwide. Melbourne Renegades won the 2024-25 title. WC Stats Pro covers the WBBL with original news and match reports, verified against official sources.",
     image: "/images/womens-batting.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["womens-batting.jpg"],
     officialWebsite: "https://www.bigbash.com.au",
@@ -491,7 +491,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Oval Invincibles", year: "2025" },
     description:
-      "The Hundred is the England and Wales Cricket Board's 100-ball competition, launched in 2021. Eight city teams play a fast, family-friendly format — 100 balls per innings, bowled in sets of five or ten — every July and August, with men's and women's matches staged as double-headers. Oval Invincibles won the men's title in 2025. CricPulse covers The Hundred with original news and match reports, verified against official sources.",
+      "The Hundred is the England and Wales Cricket Board's 100-ball competition, launched in 2021. Eight city teams play a fast, family-friendly format — 100 balls per innings, bowled in sets of five or ten — every July and August, with men's and women's matches staged as double-headers. Oval Invincibles won the men's title in 2025. WC Stats Pro covers The Hundred with original news and match reports, verified against official sources.",
     image: "/images/modern/px-31739439.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-31739439.jpg"],
     officialWebsite: "https://www.thehundred.com",
@@ -525,7 +525,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Welsh Fire", city: "Cardiff", colors: ["#e31b23", "#00b140"] },
     ],
     description:
-      "The Women's Hundred is the women's edition of the ECB's 100-ball competition, played alongside the men's tournament since 2021. Eight city teams contest 100-ball matches in July and August, and the competition has become a showcase for the women's game, with growing crowds and a final at Lord's. CricPulse covers the Women's Hundred with original news and match reports, verified against official sources.",
+      "The Women's Hundred is the women's edition of the ECB's 100-ball competition, played alongside the men's tournament since 2021. Eight city teams contest 100-ball matches in July and August, and the competition has become a showcase for the women's game, with growing crowds and a final at Lord's. WC Stats Pro covers the Women's Hundred with original news and match reports, verified against official sources.",
     image: "/images/modern/px-30387504.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30387504.jpg"],
     officialWebsite: "https://www.thehundred.com",
@@ -565,7 +565,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Yorkshire Vikings", city: "Leeds", colors: ["#0a2540", "#f5c518"] },
     ],
     description:
-      "The Vitality Blast is England and Wales' domestic Twenty20 competition, first played in 2003 as the world's first professional T20 league. All 18 first-class counties take part, playing Friday-night matches through the summer from May to September, with Finals Day at Edgbaston as one of the biggest days in the English domestic calendar. CricPulse covers the Blast with original news, verified against official sources.",
+      "The Vitality Blast is England and Wales' domestic Twenty20 competition, first played in 2003 as the world's first professional T20 league. All 18 first-class counties take part, playing Friday-night matches through the summer from May to September, with Finals Day at Edgbaston as one of the biggest days in the English domestic calendar. WC Stats Pro covers the Blast with original news, verified against official sources.",
     image: "/images/modern/px-30387498.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30387498.jpg"],
     officialWebsite: "https://www.ecb.co.uk",
@@ -599,7 +599,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Fortune Barishal", year: "2024–25" },
     description:
-      "The Bangladesh Premier League is Bangladesh's franchise Twenty20 competition, run by the BCB since 2012. Seven franchises play each December to February, with matches in Dhaka, Chattogram and Sylhet, and the league draws big crowds and a strong following across Bangladesh. Fortune Barishal won the 2024-25 title. CricPulse covers the BPL with original news and match reports, verified against official sources.",
+      "The Bangladesh Premier League is Bangladesh's franchise Twenty20 competition, run by the BCB since 2012. Seven franchises play each December to February, with matches in Dhaka, Chattogram and Sylhet, and the league draws big crowds and a strong following across Bangladesh. Fortune Barishal won the 2024-25 title. WC Stats Pro covers the BPL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-30387500.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30387500.jpg"],
     relatedTags: ["bpl"],
@@ -629,7 +629,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "MI Cape Town", year: "2025" },
     description:
-      "SA20 is South Africa's franchise Twenty20 league, launched by Cricket South Africa in 2023. Six teams play in January and February, in a short, sharp season built around sold-out stadiums and a player auction that brings the world's best to South African shores. MI Cape Town won the 2025 title. CricPulse covers SA20 with original news and match reports, verified against official sources.",
+      "SA20 is South Africa's franchise Twenty20 league, launched by Cricket South Africa in 2023. Six teams play in January and February, in a short, sharp season built around sold-out stadiums and a player auction that brings the world's best to South African shores. MI Cape Town won the 2025 title. WC Stats Pro covers SA20 with original news and match reports, verified against official sources.",
     image: "/images/modern/px-37641499.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-37641499.jpg"],
     officialWebsite: "https://www.sa20.co.za",
@@ -663,7 +663,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Boland Rocks", city: "Paarl", colors: ["#7b1e1e", "#f5c518"] },
     ],
     description:
-      "The CSA T20 Challenge is South Africa's domestic Twenty20 competition, first played in the 2003-04 season. Eight provincial teams contest the tournament, which has long been the pathway for South African players into the national side and the SA20. CricPulse covers the CSA T20 Challenge with original news, verified against official sources.",
+      "The CSA T20 Challenge is South Africa's domestic Twenty20 competition, first played in the 2003-04 season. Eight provincial teams contest the tournament, which has long been the pathway for South African players into the national side and the SA20. WC Stats Pro covers the CSA T20 Challenge with original news, verified against official sources.",
     image: "/images/modern/px-30671896.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30671896.jpg"],
     relatedTags: ["csa-t20"],
@@ -694,7 +694,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Jaffna Kings", year: "2024" },
     description:
-      "The Lanka Premier League is Sri Lanka's franchise Twenty20 competition, first played in 2020. Five teams play each July, with matches in Colombo, Kandy and Dambulla, and the league gives Sri Lanka's young players a stage alongside overseas stars. Jaffna Kings won the 2024 title, their fourth. CricPulse covers the LPL with original news and match reports, verified against official sources.",
+      "The Lanka Premier League is Sri Lanka's franchise Twenty20 competition, first played in 2020. Five teams play each July, with matches in Colombo, Kandy and Dambulla, and the league gives Sri Lanka's young players a stage alongside overseas stars. Jaffna Kings won the 2024 title, their fourth. WC Stats Pro covers the LPL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-30671898.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30671898.jpg"],
     relatedTags: ["lpl"],
@@ -729,7 +729,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Janakpur Bolts", year: "2024" },
     description:
-      "The Nepal Premier League is Nepal's franchise Twenty20 competition, launched by the Cricket Association of Nepal in 2024. Eight teams play in November and December, and the inaugural season drew huge crowds and national attention, reflecting cricket's rapid rise in Nepal. Janakpur Bolts won the first title. CricPulse covers the NPL with original news and match reports, verified against official sources.",
+      "The Nepal Premier League is Nepal's franchise Twenty20 competition, launched by the Cricket Association of Nepal in 2024. Eight teams play in November and December, and the inaugural season drew huge crowds and national attention, reflecting cricket's rapid rise in Nepal. Janakpur Bolts won the first title. WC Stats Pro covers the NPL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-27594195.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-27594195.jpg"],
     relatedTags: ["npl", "nepal-premier-league"],
@@ -761,7 +761,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "MI New York", year: "2025" },
     description:
-      "Major League Cricket is the United States' professional Twenty20 league, launched in 2023. Six teams play in June and July, with matches in Texas, North Carolina and California, and the league is the centrepiece of cricket's growth in America ahead of the sport's return to the Olympics. MI New York won the 2025 title. CricPulse covers MLC with original news and match reports, verified against official sources.",
+      "Major League Cricket is the United States' professional Twenty20 league, launched in 2023. Six teams play in June and July, with matches in Texas, North Carolina and California, and the league is the centrepiece of cricket's growth in America ahead of the sport's return to the Olympics. MI New York won the 2025 title. WC Stats Pro covers MLC with original news and match reports, verified against official sources.",
     image: "/images/modern/px-36950379.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-36950379.jpg"],
     officialWebsite: "https://www.majorleaguecricket.com",
@@ -793,7 +793,7 @@ export const LEAGUES: LeagueEntry[] = [
     ],
     defendingChampion: { team: "Dubai Capitals", year: "2025" },
     description:
-      "The International League T20 is the UAE's franchise Twenty20 competition, launched in 2023. Six teams play in January and February across Dubai, Abu Dhabi and Sharjah, with a playing XI rule that allows nine overseas players — the most of any major league — making it one of the most international tournaments in cricket. Dubai Capitals won the 2025 title. CricPulse covers the ILT20 with original news and match reports, verified against official sources.",
+      "The International League T20 is the UAE's franchise Twenty20 competition, launched in 2023. Six teams play in January and February across Dubai, Abu Dhabi and Sharjah, with a playing XI rule that allows nine overseas players — the most of any major league — making it one of the most international tournaments in cricket. Dubai Capitals won the 2025 title. WC Stats Pro covers the ILT20 with original news and match reports, verified against official sources.",
     image: "/images/modern/px-29463867.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-29463867.jpg"],
     officialWebsite: "https://www.ilt20.ae",
@@ -818,7 +818,7 @@ export const LEAGUES: LeagueEntry[] = [
     teamsNote:
       "Team line-ups change every season — the T10 franchises are re-formed for each edition, so no fixed team list is published here.",
     description:
-      "The Abu Dhabi T10 League is the world's leading ten-over cricket competition, first played in 2017. Teams play 10-over-a-side matches in November, with each game lasting about 90 minutes — a format built for fast entertainment, big hitting and a global television audience. Team line-ups change every season. CricPulse covers the Abu Dhabi T10 with original news, verified against official sources.",
+      "The Abu Dhabi T10 League is the world's leading ten-over cricket competition, first played in 2017. Teams play 10-over-a-side matches in November, with each game lasting about 90 minutes — a format built for fast entertainment, big hitting and a global television audience. Team line-ups change every season. WC Stats Pro covers the Abu Dhabi T10 with original news, verified against official sources.",
     image: "/images/modern/px-37169804.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-37169804.jpg"],
     relatedTags: ["abu-dhabi-t10", "t10"],
@@ -849,7 +849,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Trinbago Knight Riders", city: "Port of Spain", colors: ["#e31b23", "#000000"] },
     ],
     description:
-      "The Caribbean Premier League is the West Indies' franchise Twenty20 competition, first played in 2013. Six teams play in August and September, with matches across the Caribbean's most famous grounds, and the CPL is known for its party atmosphere, music and some of the most entertaining cricket in the world. CricPulse covers the CPL with original news and match reports, verified against official sources.",
+      "The Caribbean Premier League is the West Indies' franchise Twenty20 competition, first played in 2013. Six teams play in August and September, with matches across the Caribbean's most famous grounds, and the CPL is known for its party atmosphere, music and some of the most entertaining cricket in the world. WC Stats Pro covers the CPL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-21415109.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-21415109.jpg"],
     officialWebsite: "https://www.cplt20.com",
@@ -879,7 +879,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Trinbago Knight Riders", city: "Port of Spain", colors: ["#e31b23", "#000000"] },
     ],
     description:
-      "The Women's Caribbean Premier League is the women's Twenty20 competition of the West Indies, first played in 2022. Three teams contest a short tournament each August, staged alongside the men's CPL, giving the region's women cricketers a franchise stage of their own. CricPulse covers the WCPL with original news and match reports, verified against official sources.",
+      "The Women's Caribbean Premier League is the women's Twenty20 competition of the West Indies, first played in 2022. Three teams contest a short tournament each August, staged alongside the men's CPL, giving the region's women cricketers a franchise stage of their own. WC Stats Pro covers the WCPL with original news and match reports, verified against official sources.",
     image: "/images/modern/px-30387500.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30387500.jpg"],
     officialWebsite: "https://www.cplt20.com",
@@ -911,7 +911,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Wellington Firebirds", city: "Wellington", colors: ["#000000", "#f5c518"] },
     ],
     description:
-      "The Super Smash is New Zealand's domestic Twenty20 competition, first played in the 2005-06 season. Six regional teams play from December to January, with men's and women's matches staged as double-headers through the New Zealand summer. CricPulse covers the Super Smash with original news, verified against official sources.",
+      "The Super Smash is New Zealand's domestic Twenty20 competition, first played in the 2005-06 season. Six regional teams play from December to January, with men's and women's matches staged as double-headers through the New Zealand summer. WC Stats Pro covers the Super Smash with original news, verified against official sources.",
     image: "/images/modern/px-28758998.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-28758998.jpg"],
     relatedTags: ["super-smash"],
@@ -936,7 +936,7 @@ export const LEAGUES: LeagueEntry[] = [
       { name: "Speen Ghar Tigers", city: "Jalalabad", colors: ["#f5c518", "#00a651"] },
     ],
     description:
-      "The Shpageeza Cricket League is Afghanistan's domestic Twenty20 competition, first played in 2013. Five regional teams contest the tournament, which has become the main pathway for Afghan players into the national team and the world's franchise leagues. CricPulse covers the Shpageeza Cricket League with original news, verified against official sources.",
+      "The Shpageeza Cricket League is Afghanistan's domestic Twenty20 competition, first played in 2013. Five regional teams contest the tournament, which has become the main pathway for Afghan players into the national team and the world's franchise leagues. WC Stats Pro covers the Shpageeza Cricket League with original news, verified against official sources.",
     image: "/images/modern/px-28759014.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-28759014.jpg"],
     relatedTags: ["shpageeza"],
@@ -955,7 +955,7 @@ export const LEAGUES: LeagueEntry[] = [
     teamsNote:
       "Team line-ups vary by edition — EUT20 Belgium brings together club sides from across Europe, so no fixed team list is published here.",
     description:
-      "EUT20 Belgium is a European Twenty20 competition staged in Belgium, bringing together teams from across the continent's growing cricket scene. The tournament is part of cricket's expansion in Europe, where the sport is played by a fast-growing community of clubs and players. Team line-ups vary by edition. CricPulse covers EUT20 Belgium with original news, verified against official sources.",
+      "EUT20 Belgium is a European Twenty20 competition staged in Belgium, bringing together teams from across the continent's growing cricket scene. The tournament is part of cricket's expansion in Europe, where the sport is played by a fast-growing community of clubs and players. Team line-ups vary by edition. WC Stats Pro covers EUT20 Belgium with original news, verified against official sources.",
     image: "/images/modern/px-41133965.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-41133965.jpg"],
     relatedTags: ["eut20"],
@@ -978,7 +978,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 20,
     defendingChampion: { team: "India", year: "2024" },
     description:
-      "The ICC Men's T20 World Cup is cricket's global Twenty20 championship, first played in 2007. Twenty teams contest the tournament every two years, and it has produced some of the sport's most famous moments — from the first final in Johannesburg to India's title win in 2024. The next edition is one of the most-watched events in world cricket. CricPulse covers the tournament with original news and match reports, verified against official sources.",
+      "The ICC Men's T20 World Cup is cricket's global Twenty20 championship, first played in 2007. Twenty teams contest the tournament every two years, and it has produced some of the sport's most famous moments — from the first final in Johannesburg to India's title win in 2024. The next edition is one of the most-watched events in world cricket. WC Stats Pro covers the tournament with original news and match reports, verified against official sources.",
     image: "/images/modern/px-7680896.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-7680896.jpg"],
     officialWebsite: "https://www.icc-cricket.com",
@@ -999,7 +999,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 12,
     defendingChampion: { team: "New Zealand", year: "2024" },
     description:
-      "The ICC Women's T20 World Cup is the global championship for women's Twenty20 cricket, first played in 2009. Twelve teams contest the tournament every two years, and it has grown into one of the biggest events in the women's game — New Zealand won the 2024 edition in Dubai. CricPulse covers the tournament with original news and match reports, verified against official sources.",
+      "The ICC Women's T20 World Cup is the global championship for women's Twenty20 cricket, first played in 2009. Twelve teams contest the tournament every two years, and it has grown into one of the biggest events in the women's game — New Zealand won the 2024 edition in Dubai. WC Stats Pro covers the tournament with original news and match reports, verified against official sources.",
     image: "/images/modern/px-13509805.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-13509805.jpg"],
     officialWebsite: "https://www.icc-cricket.com",
@@ -1023,7 +1023,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 10,
     defendingChampion: { team: "Australia", year: "2023" },
     description:
-      "The ICC Cricket World Cup is the sport's oldest global tournament, first played in England in 1975. Ten teams contest the 50-over championship every four years, and the World Cup final is the biggest single match in cricket. Australia won the 2023 edition in Ahmedabad, their sixth title. CricPulse covers the World Cup with original news and match reports, verified against official sources.",
+      "The ICC Cricket World Cup is the sport's oldest global tournament, first played in England in 1975. Ten teams contest the 50-over championship every four years, and the World Cup final is the biggest single match in cricket. Australia won the 2023 edition in Ahmedabad, their sixth title. WC Stats Pro covers the World Cup with original news and match reports, verified against official sources.",
     image: "/images/modern/px-36741131.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-36741131.jpg"],
     officialWebsite: "https://www.icc-cricket.com",
@@ -1049,7 +1049,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 8,
     defendingChampion: { team: "Australia", year: "2022" },
     description:
-      "The ICC Women's Cricket World Cup is the global 50-over championship for women, first played in 1973 — two years before the men's tournament. Eight teams contest the event every four years, and it remains the pinnacle of the women's one-day game. Australia won the 2022 edition. CricPulse covers the tournament with original news and match reports, verified against official sources.",
+      "The ICC Women's Cricket World Cup is the global 50-over championship for women, first played in 1973 — two years before the men's tournament. Eight teams contest the event every four years, and it remains the pinnacle of the women's one-day game. Australia won the 2022 edition. WC Stats Pro covers the tournament with original news and match reports, verified against official sources.",
     image: "/images/modern/px-13509631.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-13509631.jpg"],
     officialWebsite: "https://www.icc-cricket.com",
@@ -1070,7 +1070,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 9,
     defendingChampion: { team: "South Africa", year: "2025" },
     description:
-      "The ICC World Test Championship is the global championship for Test cricket, first played in the 2019-21 cycle. Nine teams play Test series over two years, with the top two meeting in a one-off final. South Africa won the 2023-25 final at Lord's, beating Australia to lift their first WTC title. CricPulse covers the World Test Championship with original news and match reports, verified against official sources.",
+      "The ICC World Test Championship is the global championship for Test cricket, first played in the 2019-21 cycle. Nine teams play Test series over two years, with the top two meeting in a one-off final. South Africa won the 2023-25 final at Lord's, beating Australia to lift their first WTC title. WC Stats Pro covers the World Test Championship with original news and match reports, verified against official sources.",
     image: "/images/modern/px-30229973.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30229973.jpg"],
     officialWebsite: "https://www.icc-cricket.com",
@@ -1091,7 +1091,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 8,
     defendingChampion: { team: "India", year: "2025" },
     description:
-      "The ICC Champions Trophy is the 50-over tournament for the world's top eight one-day teams, first played in 1998. India won the 2025 edition, beating New Zealand in the final in Dubai, to lift their third Champions Trophy. CricPulse covers the Champions Trophy with original news and match reports, verified against official sources.",
+      "The ICC Champions Trophy is the 50-over tournament for the world's top eight one-day teams, first played in 1998. India won the 2025 edition, beating New Zealand in the final in Dubai, to lift their third Champions Trophy. WC Stats Pro covers the Champions Trophy with original news and match reports, verified against official sources.",
     image: "/images/modern/px-7680896.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-7680896.jpg"],
     officialWebsite: "https://www.icc-cricket.com",
@@ -1117,7 +1117,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 8,
     defendingChampion: { team: "India", year: "2025" },
     description:
-      "The Asia Cup is the continental championship of Asian cricket, first played in 1984. The tournament alternates between ODI and T20 formats and is organised by the Asian Cricket Council, featuring India, Pakistan, Sri Lanka, Bangladesh, Afghanistan and associate qualifiers. India won the 2025 edition, played in the T20 format in the UAE. CricPulse covers the Asia Cup with original news and match reports, verified against official sources.",
+      "The Asia Cup is the continental championship of Asian cricket, first played in 1984. The tournament alternates between ODI and T20 formats and is organised by the Asian Cricket Council, featuring India, Pakistan, Sri Lanka, Bangladesh, Afghanistan and associate qualifiers. India won the 2025 edition, played in the T20 format in the UAE. WC Stats Pro covers the Asia Cup with original news and match reports, verified against official sources.",
     image: "/images/modern/px-30387502.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30387502.jpg"],
     relatedTags: ["asia-cup"],
@@ -1140,7 +1140,7 @@ export const LEAGUES: LeagueEntry[] = [
     season: "Every 2 years",
     participants: 8,
     description:
-      "The ACC Men's Emerging Teams Asia Cup is the Asian Cricket Council's tournament for the next generation of players, first played in 2013. Under-23 and 'A' teams from Asia's full members compete alongside the continent's leading associate sides, and the tournament has become a scouting ground for future internationals. CricPulse covers the tournament with original news, verified against official sources.",
+      "The ACC Men's Emerging Teams Asia Cup is the Asian Cricket Council's tournament for the next generation of players, first played in 2013. Under-23 and 'A' teams from Asia's full members compete alongside the continent's leading associate sides, and the tournament has become a scouting ground for future internationals. WC Stats Pro covers the tournament with original news, verified against official sources.",
     image: "/images/modern/px-37169804.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-37169804.jpg"],
     relatedTags: ["emerging-teams-asia-cup"],
@@ -1164,7 +1164,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 8,
     defendingChampion: { team: "Sri Lanka", year: "2024" },
     description:
-      "The ACC Women's Asia Cup is the continental championship for women's cricket in Asia, first played in 2004. Eight teams contest the tournament, which has been played in both ODI and T20 formats, and Sri Lanka won the 2024 edition, beating India in the final in Dambulla. CricPulse covers the Women's Asia Cup with original news, verified against official sources.",
+      "The ACC Women's Asia Cup is the continental championship for women's cricket in Asia, first played in 2004. Eight teams contest the tournament, which has been played in both ODI and T20 formats, and Sri Lanka won the 2024 edition, beating India in the final in Dambulla. WC Stats Pro covers the Women's Asia Cup with original news, verified against official sources.",
     image: "/images/womens-batting.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["womens-batting.jpg"],
     relatedTags: ["womens-asia-cup", "asia-cup"],
@@ -1183,7 +1183,7 @@ export const LEAGUES: LeagueEntry[] = [
     participants: 16,
     defendingChampion: { team: "Australia", year: "2024" },
     description:
-      "The ICC Under-19 World Cup is the global championship for junior cricketers, first played in 1988. Sixteen teams contest the 50-over tournament every two years, and it has launched the careers of many of the game's biggest stars. Australia won the 2024 edition in South Africa. CricPulse covers the Under-19 World Cup with original news, verified against official sources.",
+      "The ICC Under-19 World Cup is the global championship for junior cricketers, first played in 1988. Sixteen teams contest the 50-over tournament every two years, and it has launched the careers of many of the game's biggest stars. Australia won the 2024 edition in South Africa. WC Stats Pro covers the Under-19 World Cup with original news, verified against official sources.",
     image: "/images/modern/px-30229973.jpg",
     imageCredit: CRICKET_IMAGE_CREDITS["modern/px-30229973.jpg"],
     officialWebsite: "https://www.icc-cricket.com",

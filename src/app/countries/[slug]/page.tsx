@@ -74,7 +74,7 @@ function leaguesCountryPage(country: CountryEntry): string | null {
   return known.includes(slug) ? `/leagues/country/${slug}/` : null;
 }
 
-/** Existing verified CricPulse articles about this country. */
+/** Existing verified WC Stats Pro articles about this country. */
 function getCountryNews(country: CountryEntry): ArticleMeta[] {
   const norm = (t: string) => t.toLowerCase().replace(/\s+/g, "-");
   const wanted = new Set(country.relatedTags.map(norm));
@@ -254,7 +254,7 @@ export default async function CountryPage({
                   ? `The women's national team, long known as the ${country.womenNickname}, is run by the ${country.board}.`
                   : `The women's national team is ${country.womenNickname}, run by the ${country.board}.`
                 : `The women's national team is run by the ${country.board}.`}{" "}
-              CricPulse covers women&apos;s international cricket with the
+              WC Stats Pro covers women&apos;s international cricket with the
               same original reporting as the men&apos;s game.
             </p>
           </div>
@@ -340,7 +340,7 @@ export default async function CountryPage({
           Fixtures &amp; results
         </h2>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-600">
-          CricPulse does not publish live scores, fixtures or results on
+          WC Stats Pro does not publish live scores, fixtures or results on
           this page — we only link to official sources, and only when we
           can verify the link. No fixtures, results or tables are invented
           here.
@@ -374,12 +374,12 @@ export default async function CountryPage({
           </Link>
         </div>
         <p className="mt-3 text-xs text-ink-400">
-          External links open in a new tab. CricPulse is not affiliated
+          External links open in a new tab. WC Stats Pro is not affiliated
           with the {country.board}.
         </p>
       </section>
 
-      {/* Related CricPulse news */}
+      {/* Related WC Stats Pro news */}
       {(news.length > 0 || reports.length > 0) && (
         <section className="mt-12">
           <h2 className="border-b-2 border-navy-900 pb-3 text-xl font-black tracking-tight text-navy-900">
@@ -494,7 +494,7 @@ export default async function CountryPage({
       <div className="mt-12 rounded-2xl bg-navy-50 p-6">
         <h2 className="font-black text-navy-900">About this page</h2>
         <p className="mt-2 text-sm leading-relaxed text-ink-600">
-          Everything on this page is original CricPulse reporting or a
+          Everything on this page is original WC Stats Pro reporting or a
           stable, public fact about {country.name} cricket. Board names,
           ICC status, grounds and tournaments are checked before
           publication. Photographs are freely licensed and captioned

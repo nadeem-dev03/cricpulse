@@ -6,7 +6,7 @@ excerpt: "Sahil Chauhan's 27-ball hundred for Estonia is the fastest in T20I his
 image: "/images/batting-action.jpg"
 imageAlt: "Batter playing a shot"
 imageCredit: "Acabashi, CC BY-SA 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["records", "t20i", "batting"]
 sources:

@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Latest Cricket News | ${SITE.name}`,
   description:
-    "The latest original cricket news — IPL, PSL, ICC events, BBL, CPL, WPL and international cricket, reported and fact-checked by CricPulse.",
+    "The latest original cricket news — IPL, PSL, ICC events, BBL, CPL, WPL and international cricket, reported and fact-checked by WC Stats Pro.",
   alternates: { canonical: `${SITE.url}/news/` },
 };
 

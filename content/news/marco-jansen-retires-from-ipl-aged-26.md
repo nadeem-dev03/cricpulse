@@ -7,10 +7,10 @@ excerpt: "South African fast bowler Marco Jansen has retired from the IPL with i
 image: "/images/bowling-action.jpg"
 imageAlt: "Fast bowler in delivery stride"
 imageCredit: "Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["ipl", "punjab-kings", "marco-jansen", "ipl-2027"]
-seoTitle: "Marco Jansen Retires from the IPL at 26 | CricPulse"
+seoTitle: "Marco Jansen Retires from the IPL at 26 | WC Stats Pro"
 seoDescription: "Marco Jansen has retired from the IPL with immediate effect after Punjab Kings retained him for INR 7 crore ahead of the IPL 2027 auction."
 sources:
   - "https://www.cricinfo.com/story/marco-jansen-s-ipl-retirement-pbks-co-owner-ness-wadia-wants-boards-to-take-greater-responsibility-1564850"

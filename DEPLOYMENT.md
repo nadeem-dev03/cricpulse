@@ -1,12 +1,13 @@
-# CricPulse — Deployment Guide (Cloudflare Pages, free)
+# WC Stats Pro — Deployment Guide (Cloudflare Pages, free)
 
 No purchase is made by the agent. The domain is bought by the site owner;
 everything else below is free.
 
 ## 1. Buy the domain (owner)
 
-- `cricpulse.com` is taken. Available as of 4 Dec 2026: `cricpulsenews.com`
-  (recommended), `thecricpulse.com`, `mycricpulse.com`.
+- `cricpulse.com` is taken. The live domain is `wcstatspro.com`, bought
+  9 Dec 2026 and connected on Vercel. (`cricpulsenews.com` was the earlier
+  preferred domain but was never purchased.)
 - Buy it at Spaceship (or any registrar). ~$10–15/year. Keep auto-renew on.
 - Do not buy any add-ons (hosting, email, privacy upsells are optional).
 
@@ -18,7 +19,7 @@ everything else below is free.
 2. Upload this project into it (or push from local git):
    ```bash
    cd cricpulse
-   git init && git add . && git commit -m "CricPulse launch"
+   git init && git add . && git commit -m "WC Stats Pro launch"
    git branch -M main
    git remote add origin https://github.com/nadeem-dev03/cricpulse.git
    git push -u origin main
@@ -43,7 +44,7 @@ everything else below is free.
 ## 4. Connect the custom domain
 
 1. In the Pages project → Custom domains → Set up a custom domain →
-   enter the domain (e.g. `www.cricpulsenews.com`).
+   enter the domain (e.g. `www.wcstatspro.com`).
 2. Cloudflare gives DNS records. If the domain is at Spaceship, add them
    there (Cloudflare's setup page shows the exact records). Prefer adding
    the domain to Cloudflare DNS (free) so SSL and records are automatic.

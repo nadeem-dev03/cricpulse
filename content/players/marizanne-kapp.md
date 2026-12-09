@@ -9,7 +9,7 @@ excerpt: "Marizanne Kapp has played in more landmark moments than almost any Sou
 image: "/images/womens-batting.jpg"
 imageAlt: "Belinda Clark batting for Australia Women vs India"
 imageCredit: "University of Sydney Archives, CC BY 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["marizanne kapp", "south africa", "women's champions trophy", "all-rounder"]
 seoTitle: "Marizanne Kapp profile: career, World Cup records and Champions Trophy 2027"

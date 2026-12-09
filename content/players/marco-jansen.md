@@ -9,7 +9,7 @@ excerpt: "At 26, Marco Jansen retired from the IPL weeks after Punjab Kings reta
 image: "/images/bowling-action.jpg"
 imageAlt: "Fast bowler in delivery stride"
 imageCredit: "Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["marco jansen", "south africa", "ipl", "punjab kings", "all-rounder"]
 seoTitle: "Marco Jansen profile: IPL retirement, career stats and South Africa record"

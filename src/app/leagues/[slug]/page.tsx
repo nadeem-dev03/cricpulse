@@ -101,7 +101,7 @@ function teamsImageFor(league: LeagueEntry): string {
   return "/images/modern/px-30387504.jpg";
 }
 
-/** Existing verified CricPulse articles about this league/tournament. */
+/** Existing verified WC Stats Pro articles about this league/tournament. */
 function getLeagueNews(league: LeagueEntry): ArticleMeta[] {
   const news = getAllNews();
   const byCompetition =
@@ -355,7 +355,7 @@ export default async function LeaguePage({
           />
           <figcaption className="bg-navy-50 px-4 py-2 text-xs text-ink-600">
             {IMAGE_CAPTIONS[teamsImageFile] ?? "Cricket in action"} ·{" "}
-            {CRICKET_IMAGE_CREDITS[teamsImageFile] ?? "Photo: CricPulse"}
+            {CRICKET_IMAGE_CREDITS[teamsImageFile] ?? "Photo: WC Stats Pro"}
           </figcaption>
         </figure>
 
@@ -427,7 +427,7 @@ export default async function LeaguePage({
             Squads are announced by each national board ahead of every
             edition, so no squad list is published here. When a tournament
             squad is confirmed by the ICC or the Asian Cricket Council,
-            CricPulse covers it in the news section below.
+            WC Stats Pro covers it in the news section below.
           </p>
         )}
       </section>
@@ -484,7 +484,7 @@ export default async function LeaguePage({
         </h2>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-600">
           No verified live data is available on this page right now.
-          CricPulse publishes scores, fixtures and points tables only from
+          WC Stats Pro publishes scores, fixtures and points tables only from
           official sources, and only when we can check them — so this
           section appears here as soon as the next {league.short}{" "}
           {league.type === "tournament" ? "edition" : "season"} is
@@ -503,7 +503,7 @@ export default async function LeaguePage({
             </a>
             <p className="mt-2 text-xs text-ink-400">
               Opens the league&rsquo;s official website in a new tab.
-              CricPulse is not affiliated with {league.name}.
+              WC Stats Pro is not affiliated with {league.name}.
             </p>
           </>
         )}
@@ -519,7 +519,7 @@ export default async function LeaguePage({
             </a>
             <p className="mt-2 text-xs text-ink-400">
               Opens the Cricbuzz series page in a new tab. Cricbuzz is an
-              independent score provider; CricPulse is not affiliated with
+              independent score provider; WC Stats Pro is not affiliated with
               it.
             </p>
           </>
@@ -567,7 +567,7 @@ export default async function LeaguePage({
             league.scoreLinks.pointsTable) && (
             <p className="mt-3 text-xs text-ink-400">
               Fixture, result and table links open on the official or
-              source website in a new tab — CricPulse does not publish
+              source website in a new tab — WC Stats Pro does not publish
               live scores itself.
             </p>
           )}
@@ -576,7 +576,7 @@ export default async function LeaguePage({
       <div className="mt-12 rounded-2xl bg-navy-50 p-6">
         <h2 className="font-black text-navy-900">About this page</h2>
         <p className="mt-2 text-sm leading-relaxed text-ink-600">
-          Everything on this page is original CricPulse reporting or a
+          Everything on this page is original WC Stats Pro reporting or a
           stable, public fact about the competition. Team lists, formats
           and champions are checked before publication. Photographs are
           freely licensed and captioned honestly — generic action shots are

@@ -6,7 +6,7 @@ excerpt: "Two fielders outside the circle for the first ten overs of an ODI, fiv
 image: "/images/fielding-catch.jpg"
 imageAlt: "Fielder attempting a catch"
 imageCredit: "Anthony O'Neil, CC BY-SA 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["guides", "powerplay", "odi", "t20"]
 sources:

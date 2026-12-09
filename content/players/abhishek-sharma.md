@@ -9,7 +9,7 @@ excerpt: "From a T20I debut duck to the most T20 runs in the world in 2026, Abhi
 image: "/images/batting-action.jpg"
 imageAlt: "Batter playing a shot"
 imageCredit: "Acabashi, CC BY-SA 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["abhishek sharma", "india", "t20", "syed mushtaq ali trophy", "punjab"]
 seoTitle: "Abhishek Sharma profile: T20 runs, records and the 140 that broke the record books"

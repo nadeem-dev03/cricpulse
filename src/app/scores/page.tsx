@@ -5,9 +5,9 @@ import { SITE } from "@/lib/site";
 import { LEAGUES, type LeagueEntry } from "@/data/leagues";
 
 export const metadata: Metadata = {
-  title: "Live Scores, Fixtures, Results & Points Tables | CricPulse",
+  title: "Live Scores, Fixtures, Results & Points Tables | WC Stats Pro",
   description:
-    "Live-score, fixture, result and points-table links for all 31 cricket leagues and tournaments — IPL, PSL, BBL, The Hundred, SA20, CPL and more. CricPulse does not provide real-time scores; these are links to official sources.",
+    "Live-score, fixture, result and points-table links for all 31 cricket leagues and tournaments — IPL, PSL, BBL, The Hundred, SA20, CPL and more. WC Stats Pro does not provide real-time scores; these are links to official sources.",
   alternates: { canonical: `${SITE.url}/scores/` },
 };
 
@@ -90,7 +90,7 @@ function CompetitionCard({ league }: { league: LeagueEntry }) {
         href={`/leagues/${league.slug}/`}
         className="mt-4 text-sm font-bold text-pitch-700 hover:text-navy-900"
       >
-        {league.name} on CricPulse →
+        {league.name} on WC Stats Pro →
       </Link>
     </article>
   );
@@ -131,7 +131,7 @@ export default function ScoresPage() {
           Live scores, fixtures, results &amp; points tables
         </h1>
         <p className="mt-3 max-w-3xl leading-relaxed text-white/80">
-          CricPulse does not provide real-time live scores. This page
+          WC Stats Pro does not provide real-time live scores. This page
           links you to the official score sources for every competition we
           cover — the league&rsquo;s own website first, or a verified
           Cricbuzz or ESPNcricinfo series page where the league has no
@@ -140,7 +140,7 @@ export default function ScoresPage() {
         </p>
         <p className="mt-3 max-w-3xl leading-relaxed text-white/80">
           All links open in a new tab and are clearly marked as external.
-          CricPulse is not affiliated with any league, board or score
+          WC Stats Pro is not affiliated with any league, board or score
           provider.
         </p>
       </div>
@@ -180,7 +180,7 @@ export default function ScoresPage() {
       <div className="mt-14 rounded-2xl bg-navy-50 p-6">
         <h2 className="font-black text-navy-900">About these links</h2>
         <p className="mt-2 text-sm leading-relaxed text-ink-600">
-          CricPulse is a news site, not a live-score service. We write
+          WC Stats Pro is a news site, not a live-score service. We write
           original match reports, news, guides and records — and we point
           you to the official sources for anything live. Captains and
           rankings are not listed anywhere on this site: they change too

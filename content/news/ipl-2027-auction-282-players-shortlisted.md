@@ -7,7 +7,7 @@ excerpt: "The 2027 IPL player auction will be held in Goa on 16 December, with 2
 image: "/images/stadium-night.jpg"
 imageAlt: "Night match at Narendra Modi Stadium, Ahmedabad"
 imageCredit: "Pexels (photo 36230651), Pexels License"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: true
 tags: ["ipl", "auction", "ipl-2027"]
 seoTitle: "IPL 2027 Auction: 282 Players Shortlisted for 16 December in Goa"
@@ -29,6 +29,6 @@ The auction is the first major event of the IPL 2027 cycle. Retentions were comp
 
 ## What happens next
 
-Franchises will now finalise their auction strategies: which Indian uncapped players to target, how much of their purse to keep for overseas slots, and where the bidding wars are likely. CricPulse will cover the auction live in text and publish a full list of buys, prices and squad compositions once the gavel falls in Goa.
+Franchises will now finalise their auction strategies: which Indian uncapped players to target, how much of their purse to keep for overseas slots, and where the bidding wars are likely. WC Stats Pro will cover the auction live in text and publish a full list of buys, prices and squad compositions once the gavel falls in Goa.
 
 For fans, the shortlist is the first real look at who could wear their team's colours next season. The 282 names include established internationals, domestic performers from the Syed Mushtaq Ali Trophy, and young players hoping for a first IPL contract.

@@ -7,10 +7,10 @@ excerpt: "Kusal Mendis will captain Sri Lanka in three ODIs and three T20Is in I
 image: "/images/wicketkeeper.jpg"
 imageAlt: "Wicketkeeper in action"
 imageCredit: "GWO, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["sri-lanka", "india", "kusal-mendis", "odi", "t20i"]
-seoTitle: "Kusal Mendis to Captain Sri Lanka on India Tour | CricPulse"
+seoTitle: "Kusal Mendis to Captain Sri Lanka on India Tour | WC Stats Pro"
 seoDescription: "Kusal Mendis will lead Sri Lanka in three ODIs and three T20Is in India in December 2026, with Pathum Nissanka returning from injury."
 sources:
   - "https://www.icc-cricket.com/news/sri-lanka-name-white-ball-squads-for-india-tour"

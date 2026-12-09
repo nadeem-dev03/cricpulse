@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 import { LEAGUES } from "@/data/leagues";
 
 export const metadata: Metadata = {
-  title: "Global Cricket Leagues | CricPulse",
+  title: "Global Cricket Leagues | WC Stats Pro",
   description:
     "Every major international cricket league in one place — IPL, PSL, BBL, SA20, CPL, The Hundred, ILT20, MLC and more, plus ICC and Asia Cup tournaments. Teams, season, format and the latest verified news.",
   alternates: { canonical: `${SITE.url}/leagues/` },
@@ -47,9 +47,9 @@ export default function LeaguesIndexPage() {
         <p className="mt-3 max-w-2xl leading-relaxed text-white/80">
           21 international leagues and 10 global tournaments from 14
           countries — every one with its teams and jersey colours, season,
-          format and the latest verified CricPulse news. No invented scores,
+          format and the latest verified WC Stats Pro news. No invented scores,
           fixtures or tables: anything we cannot verify against an official
-          source is left out on purpose. CricPulse does not provide
+          source is left out on purpose. WC Stats Pro does not provide
           real-time scores —{" "}
           <Link href="/scores/" className="font-bold text-pitch-500 hover:text-white">
             live-score links for every competition →

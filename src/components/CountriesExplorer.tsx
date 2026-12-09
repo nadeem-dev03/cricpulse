@@ -147,7 +147,7 @@ export default function CountriesExplorer() {
           <p className="mt-3 text-sm leading-relaxed text-ink-600">
             ICC Associate Members and the newest Full Members — every one
             with its national team, domestic leagues, grounds and the latest
-            verified CricPulse news.
+            verified WC Stats Pro news.
           </p>
           {other.length > 0 ? (
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

@@ -1,4 +1,4 @@
-# CricPulse OAuth proxy (Cloudflare Worker, free)
+# WC Stats Pro OAuth proxy (Cloudflare Worker, free)
 
 Lets Decap CMS (`/admin`) sign editors in with GitHub, without exposing any
 secret to the browser.
@@ -7,8 +7,8 @@ secret to the browser.
 
 1. **Create a GitHub OAuth app** (repo owner does this, in GitHub Settings →
    Developer settings → OAuth Apps → New OAuth App):
-   - Application name: `CricPulse CMS`
-   - Homepage URL: the site URL, e.g. `https://www.cricpulsenews.com`
+   - Application name: `WC Stats Pro CMS`
+   - Homepage URL: the site URL, e.g. `https://www.wcstatspro.com`
    - Authorization callback URL: `https://cricpulse-oauth-proxy.<your-subdomain>.workers.dev/callback`
    - Note the **Client ID**. Generate a **Client Secret** and copy it once.
 2. **Deploy this Worker** (free tier):

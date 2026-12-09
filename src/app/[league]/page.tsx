@@ -106,7 +106,7 @@ export default async function LeagueHubPage({
       <div className="mt-12 rounded-2xl bg-navy-50 p-6">
         <h2 className="font-black text-navy-900">About this hub</h2>
         <p className="mt-2 text-sm leading-relaxed text-ink-600">
-          Everything on this page is original CricPulse reporting. Match
+          Everything on this page is original WC Stats Pro reporting. Match
           results and statistics are verified against official sources before
           publication. We do not publish scores or schedules we cannot verify.
         </p>

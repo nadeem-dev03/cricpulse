@@ -7,7 +7,7 @@ excerpt: "Lucy Hamilton conceded just two runs in the Super Over after Ayaka Kat
 image: "/images/womens-batting.jpg"
 imageAlt: "Belinda Clark batting for Australia Women vs India"
 imageCredit: "University of Sydney Archives, CC BY 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["brisbane heat", "melbourne renegades", "wbbl", "lucy hamilton", "ayaka kato-stafford", "super over"]
 seoTitle: "Brisbane Heat beat Melbourne Renegades in WBBL Super Over: Hamilton, Kato-Stafford star"

@@ -7,7 +7,7 @@ excerpt: "Quinton de Kock's 70 off 48 and Duan Jansen's 4 for 45 set up a six-wi
 image: "/images/crowd.jpg"
 imageAlt: "Crowd at a cricket match"
 imageCredit: "Vijay Chennupati, CC BY 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["south africa", "bangladesh", "odi", "quinton de kock", "duan jansen"]
 seoTitle: "South Africa vs Bangladesh 1st ODI: de Kock 70, Jansen 4-45, SA win by 6 wickets"

@@ -1,4 +1,4 @@
-# CricPulse — Decap CMS configuration
+# WC Stats Pro — Decap CMS configuration
 # Content lives as Markdown in /content. Publishing commits to GitHub and
 # Cloudflare Pages redeploys automatically. No database, no paid service.
 
@@ -38,7 +38,7 @@ collections:
       - { label: "Excerpt", name: "excerpt", widget: "text", hint: "1–2 sentences, shown on cards and in search results (max ~160 characters)." }
       - { label: "Featured image", name: "image", widget: "image", required: false }
       - { label: "Image alt text", name: "imageAlt", widget: "string", required: false }
-      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Author", name: "author", widget: "string", default: "WC Stats Pro Editorial Team" }
       - { label: "Featured on homepage", name: "featured", widget: "boolean", default: false, required: false }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "SEO title", name: "seoTitle", widget: "string", required: false, hint: "Defaults to the title. Keep under 60 characters." }
@@ -58,7 +58,7 @@ collections:
       - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
       - { label: "Featured image", name: "image", widget: "image", required: false }
-      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Author", name: "author", widget: "string", default: "WC Stats Pro Editorial Team" }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
       - { label: "Body", name: "body", widget: "markdown" }
@@ -74,7 +74,7 @@ collections:
       - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
-      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Author", name: "author", widget: "string", default: "WC Stats Pro Editorial Team" }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
       - { label: "Body", name: "body", widget: "markdown" }
@@ -90,7 +90,7 @@ collections:
       - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
       - { label: "Excerpt", name: "excerpt", widget: "text", hint: "One-line career summary." }
-      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Author", name: "author", widget: "string", default: "WC Stats Pro Editorial Team" }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
       - { label: "Body", name: "body", widget: "markdown" }
@@ -106,7 +106,7 @@ collections:
       - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
-      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Author", name: "author", widget: "string", default: "WC Stats Pro Editorial Team" }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
       - { label: "Body", name: "body", widget: "markdown" }
@@ -122,7 +122,7 @@ collections:
       - { label: "Publish date", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
       - { label: "Competition", name: "competition", widget: "select", options: ["ipl", "psl", "icc", "bbl", "cpl", "wpl", "international"], required: false }
       - { label: "Excerpt", name: "excerpt", widget: "text" }
-      - { label: "Author", name: "author", widget: "string", default: "CricPulse Editorial Team" }
+      - { label: "Author", name: "author", widget: "string", default: "WC Stats Pro Editorial Team" }
       - { label: "Tags", name: "tags", widget: "list", required: false }
       - { label: "Sources (URLs, one per line)", name: "sources", widget: "list", required: false }
       - { label: "Body", name: "body", widget: "markdown" }

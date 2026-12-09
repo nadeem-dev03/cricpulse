@@ -8,7 +8,7 @@ excerpt: "Australia — six-time ODI World Cup winners, 2021 T20 World Cup winne
 image: "/images/trophy-celebration.jpg"
 imageAlt: "Australia celebrate winning the 2015 Cricket World Cup"
 imageCredit: "Storm Machine, CC BY-SA 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["australia", "teams", "international"]
 seoTitle: "Australia Cricket Team — History, Honours & Home Grounds"
 seoDescription: "Australia cricket team: six ODI World Cup titles, the 2021 T20 World Cup and the 2023 World Test Championship — history and honours."
@@ -37,4 +37,4 @@ Australia play Test cricket across the country: the Melbourne Cricket Ground, th
 
 Australian cricket is built on fast bowling depth and hard, aggressive batting. From the great sides of the 2000s — Warne, McGrath, Ponting, Gilchrist — to the current generation, the pattern has held: pace attacks that hunt in packs, and batters who score quickly and put pressure back on the opposition.
 
-*Squad and leadership details change between series. CricPulse updates team pages when Cricket Australia announces new squads.*
+*Squad and leadership details change between series. WC Stats Pro updates team pages when Cricket Australia announces new squads.*

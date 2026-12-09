@@ -1,14 +1,14 @@
 export const SITE = {
-  name: "CricPulse",
+  name: "WC Stats Pro",
   tagline: "Cricket news, reports and guides — accurate, original, always.",
   // Live domain (bought by the owner 9 Dec 2026, connected on Vercel;
   // was cricpulsenews.com before, which was never purchased).
   url: "https://www.wcstatspro.com",
   description:
-    "CricPulse covers IPL, PSL, ICC events, BBL, CPL, WPL and international cricket with original news, match reports, player profiles, team information, records and educational guides.",
-  author: "CricPulse Editorial Team",
-  twitter: "@cricpulse",
-  email: "editor@cricpulsenews.com",
+    "WC Stats Pro covers IPL, PSL, ICC events, BBL, CPL, WPL and international cricket with original news, match reports, player profiles, team information, records and educational guides.",
+  author: "WC Stats Pro Editorial Team",
+  twitter: "@wcstatspro",
+  email: "editor@wcstatspro.com",
 } as const;
 
 export type LeagueSlug =

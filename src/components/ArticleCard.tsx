@@ -19,7 +19,7 @@ export function CoverArt({
   className?: string;
 }) {
   const league = competition ? leagueBySlug(competition) : undefined;
-  const label = league ? league.short : "CricPulse";
+  const label = league ? league.short : "WC Stats Pro";
   // Two-letter monogram from the first word (e.g. "IP" for IPL, "AB" for Abhishek).
   const firstWord = title.replace(/^(The|A|An)\s+/i, "").split(/\s+/)[0] ?? "C";
   const monogram = firstWord.replace(/[^A-Za-z]/g, "").slice(0, 2).toUpperCase() || "C";

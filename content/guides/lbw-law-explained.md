@@ -6,7 +6,7 @@ excerpt: "Pitching, impact, hitting the stumps — and the umpire's call. The LB
 image: "/images/bowling-action.jpg"
 imageAlt: "Fast bowler in delivery stride"
 imageCredit: "Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["guides", "lbw", "rules"]
 sources:

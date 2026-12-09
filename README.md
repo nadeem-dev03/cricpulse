@@ -1,4 +1,4 @@
-# CricPulse — International Cricket News
+# WC Stats Pro — International Cricket News
 
 A professional, mobile-friendly cricket news website covering the IPL, PSL,
 ICC events, BBL, CPL, WPL and international cricket. Original news, match
@@ -86,7 +86,7 @@ npm run build      # static export into out/
   second image) is the header mark (`public/images/logo-icon.png`), the
   favicon (`src/app/icon.png`), the Apple touch icon
   (`src/app/apple-icon.png`) and the Organization JSON-LD logo
-  (`public/images/logo.png`). The full dark-navy "CricPulseNews" lockup
+  (`public/images/logo.png`). The full dark-navy "WC Stats ProNews" lockup
   (first image, background #01233f) is the footer logo
   (`public/images/logo-full.jpg`) and the social-share image
   (`public/images/logo-og.jpg`, 1200×630). The third variant (bat + red
@@ -139,7 +139,7 @@ npm run build      # static export into out/
   the live-scores card on each league/tournament page has a "See live
   scores on the official website" button linking to that competition's
   official site, opening in a new tab (`target="_blank"`,
-  `rel="noopener noreferrer"`), with a note that CricPulse is not
+  `rel="noopener noreferrer"`), with a note that WC Stats Pro is not
   affiliated. Plain outbound links need no permission; no official
   content is copied, framed or embedded. The button appears only where
   the official URL is known (22 of 31 pages: 15 leagues + 7 ICC
@@ -170,7 +170,7 @@ npm run build      # static export into out/
   slow-scrolling row of coloured circles (jersey colours) shows all
   21 leagues. Tapping a circle now opens that league's official score
   page (new tab) where one is verified; leagues without a verified
-  official site open their CricPulse league page instead. The caption
+  official site open their WC Stats Pro league page instead. The caption
   says so plainly. The marquee pauses on hover and stops under
   prefers-reduced-motion.
 
@@ -198,7 +198,7 @@ npm run build      # static export into out/
   (men + women), domestic leagues, tournaments hosted (omitted where
   none — Nepal, Canada, Namibia, Papua New Guinea), famous grounds,
   "Fixtures & results" section with an honest note (no verified live
-  data on the page) plus verified official links, related CricPulse
+  data on the page) plus verified official links, related WC Stats Pro
   articles where matches exist (tag match, omitted if none), internal
   links to related leagues/countries, FAQ section + FAQPage JSON-LD,
   BreadcrumbList JSON-LD, unique title/meta/canonical/OG. All static
@@ -241,10 +241,10 @@ npm run build      # static export into out/
 
 ## Live Scores / Fixtures / Results / Points Table (added 4 Dec 2026)
 
-- **No live-score service, no API:** CricPulse does not provide
+- **No live-score service, no API:** WC Stats Pro does not provide
   real-time scores. Every score/fixture/result/table link is an
   outbound link to an official source, opened in a new tab and
-  labelled as external. Nothing is claimed as CricPulse's own live
+  labelled as external. Nothing is claimed as WC Stats Pro's own live
   data anywhere on the site.
 - **Data:** `scoreLinks` on each entry in `src/data/leagues.ts`
   (`live`, `fixtures`, `results`, `pointsTable`) — 24 of 31
@@ -276,7 +276,7 @@ npm run build      # static export into out/
   WPL fixtures have no verified official path, so those buttons are
   omitted.
 - **Routes:** `/scores/` hub (editorial intro stating honestly that
-  CricPulse does not provide real-time scores; cards for all 31
+  WC Stats Pro does not provide real-time scores; cards for all 31
   competitions with their verified links; ItemList JSON-LD; linked
   from the homepage Leagues teaser, the `/leagues/` hub and every
   country page). "Scores" is in the main nav (`NAV_LINKS`) after

@@ -9,7 +9,7 @@ excerpt: "Last in their first four PSL seasons, Lahore Qalandars have since won 
 image: "/images/stadium-day.jpg"
 imageAlt: "Cricket stadium on match day"
 imageCredit: "Dimpal2026, CC0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["lahore qalandars", "psl", "shaheen afridi", "gaddafi stadium"]
 seoTitle: "Lahore Qalandars: history, PSL titles in 2022, 2023 and 2025, and Shaheen Afridi"

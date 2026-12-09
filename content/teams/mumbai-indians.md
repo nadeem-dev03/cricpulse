@@ -9,7 +9,7 @@ excerpt: "Five IPL titles, two Champions League crowns and a captain back where 
 image: "/images/stadium-night.jpg"
 imageAlt: "Night match at Narendra Modi Stadium, Ahmedabad"
 imageCredit: "Pexels (photo 36230651), Pexels License"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["mumbai indians", "ipl", "rohit sharma", "hardik pandya", "wankhede"]
 seoTitle: "Mumbai Indians: history, five IPL titles and Rohit Sharma's return as captain"

@@ -6,7 +6,7 @@ excerpt: "Muttiah Muralitharan's 800 wickets heads the all-time Test list. The f
 image: "/images/bowling-action.jpg"
 imageAlt: "Fast bowler in delivery stride"
 imageCredit: "Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["records", "test", "bowling", "murali", "warne"]
 seoTitle: "Most Wickets in Test Cricket: All-Time Top 10 (Verified)"
 seoDescription: "The all-time leading wicket-takers in Test cricket — Muralitharan 800, Warne 708, Anderson 704 — with verified figures as of December 2026."

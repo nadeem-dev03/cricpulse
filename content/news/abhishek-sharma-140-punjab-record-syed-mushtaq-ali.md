@@ -6,7 +6,7 @@ excerpt: "Abhishek Sharma smashed 140 off 52 balls as Punjab posted 326 for 7 ag
 image: "/images/batting-action.jpg"
 imageAlt: "Batter playing a shot"
 imageCredit: "Acabashi, CC BY-SA 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["india-domestic", "syed-mushtaq-ali", "abhishek-sharma", "t20"]
 seoTitle: "Abhishek Sharma 140 off 52: Punjab Post Record 326 in SMAT"
 seoDescription: "Abhishek Sharma hit 140 off 52 balls with 12 fours and 11 sixes as Punjab made 326/7 against Mumbai in the Syed Mushtaq Ali Trophy in Nagpur."

@@ -24,7 +24,7 @@ export interface CountryGround {
 
 export interface CountryLeague {
   name: string;
-  /** /leagues/<slug>/ link when a CricPulse league page exists. */
+  /** /leagues/<slug>/ link when a WC Stats Pro league page exists. */
   leagueSlug?: string;
   note?: string;
 }
@@ -60,7 +60,7 @@ export interface CountryEntry {
   landmarkName: string;
   landmarkImage: string;
   landmarkCredit: string;
-  /** Article tags used to find related CricPulse news. */
+  /** Article tags used to find related WC Stats Pro news. */
   relatedTags: string[];
 }
 
@@ -116,7 +116,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find India cricket fixtures?",
-        a: "The BCCI publishes India's fixtures on its official website, bcci.tv. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The BCCI publishes India's fixtures on its official website, bcci.tv. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has India hosted?",
@@ -173,7 +173,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Pakistan cricket fixtures?",
-        a: "The Pakistan Cricket Board publishes fixtures on its official website, pcb.com.pk. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The Pakistan Cricket Board publishes fixtures on its official website, pcb.com.pk. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Pakistan?",
@@ -233,7 +233,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Australia cricket fixtures?",
-        a: "Cricket Australia publishes fixtures on its official website, cricket.com.au. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket Australia publishes fixtures on its official website, cricket.com.au. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has Australia hosted?",
@@ -296,7 +296,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find England cricket fixtures?",
-        a: "The ECB publishes fixtures on its official website, ecb.co.uk. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The ECB publishes fixtures on its official website, ecb.co.uk. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has England hosted?",
@@ -353,7 +353,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find South Africa cricket fixtures?",
-        a: "Cricket South Africa publishes fixtures on its official website, cricket.co.za. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket South Africa publishes fixtures on its official website, cricket.co.za. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has South Africa hosted?",
@@ -410,7 +410,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find New Zealand cricket fixtures?",
-        a: "New Zealand Cricket publishes fixtures on its official website, nzc.nz. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "New Zealand Cricket publishes fixtures on its official website, nzc.nz. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has New Zealand hosted?",
@@ -464,7 +464,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Sri Lanka cricket fixtures?",
-        a: "Sri Lanka Cricket publishes fixtures on its official website, srilankacricket.lk. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Sri Lanka Cricket publishes fixtures on its official website, srilankacricket.lk. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Sri Lanka?",
@@ -521,7 +521,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Bangladesh cricket fixtures?",
-        a: "The Bangladesh Cricket Board publishes fixtures on its official website, tigercricket.com.bd. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The Bangladesh Cricket Board publishes fixtures on its official website, tigercricket.com.bd. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has Bangladesh hosted?",
@@ -572,7 +572,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Afghanistan cricket fixtures?",
-        a: "The Afghanistan Cricket Board publishes fixtures on its official website, cricket.af. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The Afghanistan Cricket Board publishes fixtures on its official website, cricket.af. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Afghanistan?",
@@ -632,7 +632,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find West Indies cricket fixtures?",
-        a: "Cricket West Indies publishes fixtures on its official website, windiescricket.com. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket West Indies publishes fixtures on its official website, windiescricket.com. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has West Indies hosted?",
@@ -683,7 +683,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Ireland cricket fixtures?",
-        a: "Cricket Ireland publishes fixtures on its official website, cricketireland.ie. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket Ireland publishes fixtures on its official website, cricketireland.ie. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Ireland?",
@@ -736,7 +736,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Zimbabwe cricket fixtures?",
-        a: "Zimbabwe Cricket publishes fixtures on its official website, zimcricket.org. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Zimbabwe Cricket publishes fixtures on its official website, zimcricket.org. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Zimbabwe?",
@@ -786,7 +786,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Netherlands cricket fixtures?",
-        a: "The KNCB publishes fixtures on its official website, kncb.nl. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The KNCB publishes fixtures on its official website, kncb.nl. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Netherlands?",
@@ -837,7 +837,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Scotland cricket fixtures?",
-        a: "Cricket Scotland publishes fixtures on its official website, cricketscotland.com. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket Scotland publishes fixtures on its official website, cricketscotland.com. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Scotland?",
@@ -885,7 +885,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Nepal cricket fixtures?",
-        a: "The Cricket Association of Nepal publishes fixtures on its official website, cricketnepal.org.np. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The Cricket Association of Nepal publishes fixtures on its official website, cricketnepal.org.np. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Nepal?",
@@ -937,7 +937,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find United States cricket fixtures?",
-        a: "USA Cricket publishes fixtures on its official website, usacricket.org. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "USA Cricket publishes fixtures on its official website, usacricket.org. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has United States hosted?",
@@ -985,7 +985,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Canada cricket fixtures?",
-        a: "Cricket Canada publishes fixtures on its official website, cricketcanada.org. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket Canada publishes fixtures on its official website, cricketcanada.org. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Canada?",
@@ -1038,7 +1038,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find UAE cricket fixtures?",
-        a: "The Emirates Cricket Board publishes fixtures on its official website, emiratescricket.com. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "The Emirates Cricket Board publishes fixtures on its official website, emiratescricket.com. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments has UAE hosted?",
@@ -1086,7 +1086,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Oman cricket fixtures?",
-        a: "Oman Cricket publishes fixtures on its official website, omancricket.org. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Oman Cricket publishes fixtures on its official website, omancricket.org. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Oman?",
@@ -1135,7 +1135,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Namibia cricket fixtures?",
-        a: "Cricket Namibia publishes fixtures on its official website, cricketnamibia.com. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket Namibia publishes fixtures on its official website, cricketnamibia.com. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Namibia?",
@@ -1183,7 +1183,7 @@ export const COUNTRIES: CountryEntry[] = [
       },
       {
         q: "Where can I find Papua New Guinea cricket fixtures?",
-        a: "Cricket PNG publishes fixtures on its official website, cricketpng.org.pg. CricPulse links to official sources for fixtures and results and never publishes invented schedules.",
+        a: "Cricket PNG publishes fixtures on its official website, cricketpng.org.pg. WC Stats Pro links to official sources for fixtures and results and never publishes invented schedules.",
       },
       {
         q: "Which international tournaments are associated with Papua New Guinea?",

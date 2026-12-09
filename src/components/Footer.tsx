@@ -10,7 +10,7 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/logo-full.jpg"
-              alt="CricPulse News — Cricket News & Guides"
+              alt="WC Stats Pro News — Cricket News & Guides"
               width={280}
               height={93}
               className="block h-auto w-full"
@@ -100,7 +100,7 @@ export default function Footer() {
           <ul className="mt-4 space-y-2 text-sm">
             <li>
               <Link href="/about/" className="text-white/80 hover:text-white">
-                About CricPulse
+                About WC Stats Pro
               </Link>
             </li>
             <li>
@@ -141,7 +141,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-white/60 sm:flex-row sm:px-6">
-          <p>© {new Date().getFullYear()} CricPulse. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} WC Stats Pro. All rights reserved.</p>
           <p>
             Independent cricket coverage. Not affiliated with the ICC, IPL,
             PSL, BBL, CPL or WPL.

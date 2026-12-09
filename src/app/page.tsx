@@ -324,7 +324,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-7xl px-4 pt-12 sm:px-6">
         <div className="rounded-2xl bg-navy-50 p-6 sm:p-8">
           <h2 className="font-display text-3d-light text-lg tracking-wide text-navy-900">
-            Why read CricPulse?
+            Why read WC Stats Pro?
           </h2>
           <div className="mt-4 grid gap-5 text-sm leading-relaxed text-ink-600 sm:grid-cols-3">
             <p>

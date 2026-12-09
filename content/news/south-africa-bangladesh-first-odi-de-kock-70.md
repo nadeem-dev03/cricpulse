@@ -7,10 +7,10 @@ excerpt: "Quinton de Kock smashed 70 off 48 balls as South Africa chased down 24
 image: "/images/crowd.jpg"
 imageAlt: "Crowd at a cricket match"
 imageCredit: "Vijay Chennupati, CC BY 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["south-africa", "bangladesh", "odi", "quinton-de-kock", "duan-jansen"]
-seoTitle: "South Africa Beat Bangladesh by Six Wickets in First ODI | CricPulse"
+seoTitle: "South Africa Beat Bangladesh by Six Wickets in First ODI | WC Stats Pro"
 seoDescription: "Quinton de Kock hit 70 off 48 balls as South Africa beat Bangladesh by six wickets in the first ODI at Buffalo Park on 1 December 2026."
 sources:
   - "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-report"

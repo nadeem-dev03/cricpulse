@@ -1,4 +1,4 @@
-# CricPulse image map
+# WC Stats Pro image map
 
 Apply AFTER the fact-checking pass finishes (verifiers edit content files —
 do not edit frontmatter while they are running).

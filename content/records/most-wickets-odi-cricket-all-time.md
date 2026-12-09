@@ -6,7 +6,7 @@ excerpt: "Muttiah Muralitharan's 534 wickets lead the all-time ODI list. The top
 image: "/images/bowling-action.jpg"
 imageAlt: "Fast bowler in delivery stride"
 imageCredit: "Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["records", "odi", "bowling"]
 sources:

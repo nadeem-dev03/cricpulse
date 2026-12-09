@@ -6,7 +6,7 @@ excerpt: "Sachin Tendulkar's 18,426 runs lead the all-time ODI list. The top 10 
 image: "/images/batting-action.jpg"
 imageAlt: "Batter playing a shot"
 imageCredit: "Acabashi, CC BY-SA 4.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["records", "odi", "batting"]
 sources:

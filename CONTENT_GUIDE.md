@@ -1,6 +1,6 @@
-# CricPulse Content Guide
+# WC Stats Pro Content Guide
 
-How to write for CricPulse. Every contributor — human or AI — follows this.
+How to write for WC Stats Pro. Every contributor — human or AI — follows this.
 
 ## The rules (non-negotiable)
 
@@ -22,7 +22,7 @@ date: "2026-12-04"              # YYYY-MM-DD
 competition: "ipl"              # ipl | psl | icc | bbl | cpl | wpl | international (optional)
 excerpt: "One or two sentences (max ~160 characters)."
 image: ""                       # optional; cover art is generated if empty
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 featured: false                 # true for at most one article (homepage hero)
 tags: ["ipl", "auction"]
 seoTitle: ""                    # optional, defaults to title

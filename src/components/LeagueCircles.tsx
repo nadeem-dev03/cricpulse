@@ -9,7 +9,7 @@ import { LEAGUES, type LeagueEntry } from "@/data/leagues";
  *
  * Tapping a circle opens the league's official website for live scores
  * (new tab) where one is verified; leagues without a verified official
- * site open their CricPulse league page instead.
+ * site open their WC Stats Pro league page instead.
  */
 const FALLBACK_COLORS: Record<string, string> = {
   "vitality-blast": "#1d4ed8",
@@ -76,7 +76,7 @@ export default function LeagueCircles() {
       </div>
       <p className="mt-3 text-center text-xs text-ink-400">
         Tap a circle for live scores — official sites open in a new tab;
-        leagues without an official site open their CricPulse page
+        leagues without an official site open their WC Stats Pro page
       </p>
     </section>
   );

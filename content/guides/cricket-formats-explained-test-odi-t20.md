@@ -6,7 +6,7 @@ excerpt: "Test, ODI and T20 cricket explained in plain English — how long each
 image: "/images/pitch.jpg"
 imageAlt: "A cricket pitch"
 imageCredit: "BatAndBall, CC BY-SA 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["guides", "formats", "test", "odi", "t20", "basics"]
 seoTitle: "Cricket Formats Explained: Test vs ODI vs T20"
 seoDescription: "Test, ODI and T20 cricket explained simply — match length, innings, overs, how to win, and the tournaments that matter in each format."

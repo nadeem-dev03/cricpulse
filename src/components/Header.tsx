@@ -15,7 +15,7 @@ export default function Header() {
           <p className="hidden text-navy-100 sm:block">
             {SITE.tagline}
           </p>
-          <p className="text-navy-100 sm:hidden">CricPulse</p>
+          <p className="text-navy-100 sm:hidden">WC Stats Pro</p>
           <div className="flex items-center gap-4">
             <Link href="/about/" className="hover:text-white">
               About
@@ -141,7 +141,7 @@ export default function Header() {
               <Link
                 key={l.href}
                 href={l.href}
-                title="BPL — open the CricPulse league page"
+                title="BPL — open the WC Stats Pro league page"
                 className="whitespace-nowrap rounded-full border border-line px-3 py-1 text-xs font-bold text-navy-800 transition hover:border-pitch-600 hover:bg-pitch-50 hover:text-pitch-700"
               >
                 {l.label}

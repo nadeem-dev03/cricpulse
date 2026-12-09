@@ -7,7 +7,7 @@ excerpt: "Rain on the final day in Christchurch left India 150 for 1 chasing 418
 image: "/images/test-match.jpg"
 imageAlt: "Test match action, India vs Pakistan"
 imageCredit: "Powru, CC BY-SA 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["india", "new-zealand", "test-cricket", "wtc", "christchurch"]
 seoTitle: "India vs New Zealand 0-0: Rain Ends Christchurch Test in a Draw"
 seoDescription: "India reached 150/1 chasing 418 when rain ended the Christchurch Test. The two-Test series finished 0-0, hurting both sides' WTC final hopes."

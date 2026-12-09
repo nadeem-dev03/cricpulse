@@ -9,7 +9,7 @@ excerpt: "Sachin Tendulkar — the most runs in Test and ODI cricket, 100 intern
 image: "/images/batting-sachin.jpg"
 imageAlt: "Sachin Tendulkar batting"
 imageCredit: "Vikas, CC BY 2.0, via Wikimedia Commons"
-author: "CricPulse Editorial Team"
+author: "WC Stats Pro Editorial Team"
 tags: ["sachin-tendulkar", "india", "batting", "records"]
 seoTitle: "Sachin Tendulkar — Career, Records & 100 Centuries"
 seoDescription: "Sachin Tendulkar: 15,921 Test runs, 18,426 ODI runs, 100 international centuries and the 2011 World Cup — the full career profile."

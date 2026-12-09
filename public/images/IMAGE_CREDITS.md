@@ -1,6 +1,6 @@
-# CricPulse image credits
+# WC Stats Pro image credits
 
-Every photograph on CricPulse is used under a free licence. Full attribution:
+Every photograph on WC Stats Pro is used under a free licence. Full attribution:
 
 - **batting-sachin.jpg** — File:Master Blaster at work.jpg — CC BY 2.0 — by Vikas — https://commons.wikimedia.org/wiki/File%3AMaster_Blaster_at_work.jpg
 - **batting-action.jpg** — File:Cambridge University CC v MCC at Cambridge, England 023.jpg — CC BY-SA 4.0 — by Acabashi — https://commons.wikimedia.org/wiki/File%3ACambridge_University_CC_v_MCC_at_Cambridge%2C_England_023.jpg

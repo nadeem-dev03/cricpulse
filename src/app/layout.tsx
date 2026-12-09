@@ -64,7 +64,7 @@ export const metadata: Metadata = {
         url: "/images/logo-og.jpg",
         width: 1200,
         height: 630,
-        alt: "CricPulse News — Cricket News & Guides",
+        alt: "WC Stats Pro News — Cricket News & Guides",
       },
     ],
   },

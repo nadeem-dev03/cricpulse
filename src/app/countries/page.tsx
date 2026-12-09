@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 import { COUNTRIES } from "@/data/countries";
 
 export const metadata: Metadata = {
-  title: "Global Cricket Countries | CricPulse",
+  title: "Global Cricket Countries | WC Stats Pro",
   description:
     "Every major cricket-playing country in one place — India, Pakistan, Australia, England, South Africa, New Zealand and 15 more. National teams, domestic leagues, famous grounds, tournaments and the latest verified news.",
   alternates: { canonical: `${SITE.url}/countries/` },
@@ -47,7 +47,7 @@ export default function CountriesIndexPage() {
           21 cricket-playing countries — the 10 major Full Members and 11
           other international teams. Every country page has its national
           team, domestic leagues, famous grounds, tournaments hosted and
-          the latest verified CricPulse news. No invented fixtures, scores
+          the latest verified WC Stats Pro news. No invented fixtures, scores
           or tables: anything we cannot verify against an official source
           is left out on purpose.
         </p>
@@ -62,7 +62,7 @@ export default function CountriesIndexPage() {
           men&apos;s and women&apos;s national teams, the domestic leagues,
           the famous grounds and the tournaments the country has hosted.
           Fixtures and results are linked from the official board website
-          — CricPulse never publishes scores or schedules it cannot verify.
+          — WC Stats Pro never publishes scores or schedules it cannot verify.
           Captains and rankings are not listed anywhere on the site: they
           change too often to keep accurate without a live data feed.
         </p>
