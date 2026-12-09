@@ -50,13 +50,14 @@ npm run build      # static export into out/
 - **Direct way:** add a Markdown file under `content/<type>/` following
   [CONTENT_GUIDE.md](CONTENT_GUIDE.md), commit, and push to `main`.
 
-## Domain status (4 December 2026)
+## Domain status (9 December 2026)
 
 - `cricpulse.com` is **taken** (registered at GoDaddy).
-- **Preferred domain: `cricpulsenews.com`** — availability confirmed twice
-  via RDAP (4 Dec 2026). Purchase + final approval still with the owner;
-  nothing has been bought.
-- The site URL is set to `https://www.cricpulsenews.com` in
+- **Live domain: `wcstatspro.com`** — bought by the owner 9 Dec 2026 and
+  connected on Vercel (apex A → 76.76.21.21, www CNAME →
+  cname.vercel-dns.com). `cricpulsenews.com` was the earlier preferred
+  domain but was never purchased.
+- The site URL is set to `https://www.wcstatspro.com` in
   `src/lib/site.ts` and `public/admin/config.yml`. If the owner picks a
   different domain, change it in those two places and redeploy.
 
