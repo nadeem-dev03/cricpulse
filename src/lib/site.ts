@@ -1,9 +1,9 @@
 export const SITE = {
   name: "CricPulse",
   tagline: "Cricket news, reports and guides — accurate, original, always.",
-  // Preferred domain (availability confirmed twice via RDAP, 4 Dec 2026;
-  // purchase + final approval still with the owner).
-  url: "https://www.cricpulsenews.com",
+  // Live domain (bought by the owner 9 Dec 2026, connected on Vercel;
+  // was cricpulsenews.com before, which was never purchased).
+  url: "https://www.wcstatspro.com",
   description:
     "CricPulse covers IPL, PSL, ICC events, BBL, CPL, WPL and international cricket with original news, match reports, player profiles, team information, records and educational guides.",
   author: "CricPulse Editorial Team",
