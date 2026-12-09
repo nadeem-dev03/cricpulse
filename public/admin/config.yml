@@ -20,8 +20,8 @@ public_folder: "/images/uploads"
 # Publish workflow: Draft -> In Review -> Ready -> Publish.
 publish_mode: editorial_workflow
 
-site_url: https://www.cricpulsenews.com
-display_url: https://www.cricpulsenews.com
+site_url: https://www.wcstatspro.com
+display_url: https://www.wcstatspro.com
 logo_url: /images/logo.png
 
 collections:
