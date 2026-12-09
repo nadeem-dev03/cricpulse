@@ -47,8 +47,8 @@ export default function Header() {
             />
             <span className="leading-none">
               <span className="block font-display text-[1.7rem] leading-none tracking-wide">
-                <span className="text-3d-dark">Cric</span>
-                <span className="text-3d-accent">Pulse</span>
+                <span className="text-3d-dark">WC Stats</span>
+                <span className="text-3d-accent"> Pro</span>
               </span>
               <span className="mt-0.5 block text-[11px] font-semibold uppercase tracking-[0.18em] text-navy-100">
                 Cricket News &amp; Guides

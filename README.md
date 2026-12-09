@@ -81,18 +81,20 @@ npm run build      # static export into out/
   classes in `src/app/globals.css`, and the hero headline floats gently
   (`.animate-float-3d`, disabled under `prefers-reduced-motion`). Added
   4 Dec 2026 at the owner's request ("3D animation wala font").
-- **Logo (owner-supplied artwork, 4 Dec 2026):** the owner sent three
-  logo variants; two are used. The square "C" icon (cropped from the
-  second image) is the header mark (`public/images/logo-icon.png`), the
-  favicon (`src/app/icon.png`), the Apple touch icon
-  (`src/app/apple-icon.png`) and the Organization JSON-LD logo
-  (`public/images/logo.png`). The full dark-navy "WC Stats ProNews" lockup
-  (first image, background #01233f) is the footer logo
-  (`public/images/logo-full.jpg`) and the social-share image
-  (`public/images/logo-og.jpg`, 1200×630). The third variant (bat + red
-  ball on white) was NOT used — white background and red ball clash with
-  the navy/emerald brand. Live on Vercel 4 Dec 2026, verified desktop +
-  mobile.
+- **Logo (owner-supplied artwork, 9 Dec 2026):** after the rebrand to
+  WC Stats Pro the owner sent three logo variants and picked the first —
+  gold World Cup trophy + globe + red ball + green stats bars with
+  "WCStatsPro" in a navy banner (black background). The full lockup is the
+  footer logo (`public/images/logo-full.jpg`, black background recoloured
+  to the footer navy #01233f so it blends) and the social-share image
+  (`public/images/logo-og.jpg`, 1200×630, black background kept). The
+  gold-trophy crop is the header mark (`public/images/logo-icon.png`),
+  the favicon (`src/app/icon.png` + `src/app/favicon.ico`), the Apple
+  touch icon (`src/app/apple-icon.png`) and the Organization JSON-LD logo
+  (`public/images/logo.png`). The other two variants (wide swoosh
+  wordmarks, no trophy) were NOT used. The old CricPulse logo files were
+  replaced the same day; the logo goes live with the next Vercel deploy
+  (deploy is blocked — see Domain status).
 
 ## Global Cricket Leagues (added 4 Dec 2026)
 
