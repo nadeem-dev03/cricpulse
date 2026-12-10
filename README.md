@@ -285,6 +285,7 @@ npm run build      # static export into out/
   Countries. Each league page's "Live scores" card keeps its official
   button and adds "View Fixtures", "View Results" and "View Points
   Table" buttons only where verified.
+- **3D style on every page (added 10 Dec 2026, commit 5682f0d):** the Anton display-font + extruded text-shadow treatment that was already on page heroes and article h1s now also covers article-body h2/h3 (every article/team/player/guide page's section headings, e.g. Honours, Leadership) and all card titles (ArticleCard, PlayerCard, TeamCard, LeagueCard). Header logo and Related-stories heading were already 3D. Card titles dropped the red hover colour so the 3D navy stays intact; cards still lift with hover:shadow-lg.
 - **Header live-score strip (added 4 Dec 2026):** the secondary pill
   row under the main nav now lists the 10 famous leagues (IPL, PSL,
   BBL, The Hundred, SA20, CPL, ILT20, MLC, WPL, BPL) as buttons
