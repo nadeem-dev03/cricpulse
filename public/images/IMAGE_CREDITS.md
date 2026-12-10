@@ -94,3 +94,43 @@ All from Wikimedia Commons, free licences, saved under `public/images/teams/`. A
 - **teams/ireland.jpg** — File:Ireland vs Pakistan2.jpg — CC BY 2.0 — by p_a_h — https://commons.wikimedia.org/wiki/File%3AIreland_vs_Pakistan2.jpg
 
 Note: Sri Lanka's photo is a practice shot — the best freely licensed team shot on Commons; swap if a better one appears. Pakistan's photo was FIXED again 10 Dec 2026 at the user's request: the whole team lifting the Champions Trophy at The Oval, 2017 (bmnnetwork, CC BY 2.0, via Flickr; 620x400 is the largest freely available version — no bigger copy exists).
+
+## Player photos (3 per team post-2000 + Imran Khan, added 10 Dec 2026)
+
+All from Wikimedia Commons, free licences, saved under `public/images/players/`. Sean Williams (Zimbabwe) has NO photo — no freely licensed image of the cricketer exists anywhere; his page is held back until one is found. Six photos were swapped for larger versions at install time (Nabi, Kallis, Mahela, Ponting, Williamson, Steyn — see the file notes in PLAYER_IMAGES_REPORT.md):
+
+- **players/shahid-afridi.jpg** — File:Shahid Afridi at the County Ground, Taunton, during Pakistan's 2010 tour of England - 20100902.jpg — CC BY-SA 3.0 — by Harrias — https://commons.wikimedia.org/wiki/File%3AShahid_Afridi_at_the_County_Ground%2C_Taunton%2C_during_Pakistan%27s_2010_tour_of_England_-_20100902.jpg
+- **players/younis-khan.jpg** — File:YounisKhan1.jpg — CC BY 2.0 — by Charaka Ranasinghe — https://commons.wikimedia.org/wiki/File%3AYounisKhan1.jpg
+- **players/babar-azam.jpg** — File:Babar Azam Cover Drive.jpg — CC0 — by Musharaf Keen02 — https://commons.wikimedia.org/wiki/File%3ABabar_Azam_Cover_Drive.jpg
+- **players/imran-khan.jpg** — File:Imran Khan.jpg — CC BY-SA 3.0 — by Jawad Zakariya — https://commons.wikimedia.org/wiki/File%3AImran_Khan.jpg
+- **players/virat-kohli.jpg** — File:Virat Kohli Batting.jpg — CC BY 2.0 — by lensbug.chandru — https://commons.wikimedia.org/wiki/File%3AVirat_Kohli_Batting.jpg
+- **players/ms-dhoni.jpg** — File:Dhoni behind Stumps.jpg — CC BY-SA 2.0 — by Pulkitsinha — https://commons.wikimedia.org/wiki/File%3ADhoni_behind_Stumps.jpg
+- **players/ricky-ponting.jpg** — File:Cricketer Ricky Ponting (24079181379).jpg — CC BY 2.0 — by Tourism Victoria — https://commons.wikimedia.org/wiki/File%3ACricketer_Ricky_Ponting_%2824079181379%29.jpg
+- **players/shane-warne.jpg** — File:Shane Warne bowling 2009.jpg — CC BY 2.0 — by Chris Brown — https://commons.wikimedia.org/wiki/File%3AShane_Warne_bowling_2009.jpg
+- **players/steve-smith.jpg** — File:Steve Smith Cricketer.jpg — CC BY 2.0 — by David Molloy — https://commons.wikimedia.org/wiki/File%3ASteve_Smith_Cricketer.jpg
+- **players/joe-root.jpg** — File:Joe root.jpg — CC BY-SA 3.0 — by Brian Minkoff-London Pixels — https://commons.wikimedia.org/wiki/File%3AJoe_root.jpg
+- **players/ben-stokes.jpg** — File:Ben Stokes bowling , 2013.jpg — CC BY 2.0 — by Dan Heap — https://commons.wikimedia.org/wiki/File%3ABen_Stokes_bowling_%2C_2013.jpg
+- **players/james-anderson.jpg** — File:James Anderson bowling, 2013-14.jpg — CC BY 2.0 — by Dan Heap — https://commons.wikimedia.org/wiki/File%3AJames_Anderson_bowling%2C_2013-14.jpg
+- **players/kane-williamson.jpg** — File:Kane Williamson in Cricket World Cup 2019.jpg — CC BY-SA 2.0 — by Mark Lockett — https://commons.wikimedia.org/wiki/File%3AKane_Williamson_in_Cricket_World_Cup_2019.jpg
+- **players/ross-taylor.jpg** — File:England vs. New Zealand 2015 (50).jpg — CC BY 2.0 — by Ben Sutherland — https://commons.wikimedia.org/wiki/File%3AEngland_vs._New_Zealand_2015_%2850%29.jpg
+- **players/trent-boult.jpg** — File:Trent Boult 2.jpg — CC BY-SA 4.0 — by YellowMonkey/Blnguyen — https://commons.wikimedia.org/wiki/File%3ATrent_Boult_2.jpg
+- **players/ab-de-villiers.jpg** — File:AB de Villiers 2.jpg — CC BY-SA 2.0 — by paddynapper — https://commons.wikimedia.org/wiki/File%3AAB_de_Villiers_2.jpg
+- **players/dale-steyn.jpg** — File:Dale Steyn 2.jpg — CC BY-SA 4.0 — by YellowMonkey/Blnguyen — https://commons.wikimedia.org/wiki/File%3ADale_Steyn_2.jpg
+- **players/jacques-kallis.jpg** — File:Jacques Kallis batting 1.jpg — CC BY 3.0 — by Kolkata Knight Riders - Official — https://commons.wikimedia.org/wiki/File%3AJacques_Kallis_batting_1.jpg
+- **players/kumar-sangakkara.jpg** — File:Kumar Sangakkara batting in his final ODI in Sri Lanka.JPG — CC BY-SA 4.0 — by Amal316 — https://commons.wikimedia.org/wiki/File%3AKumar_Sangakkara_batting_in_his_final_ODI_in_Sri_Lanka.JPG
+- **players/mahela-jayawardene.jpg** — File:Mahela batting vs England in his final ODI in Sri Lanka.JPG — CC BY-SA 4.0 — by Amal316 — https://commons.wikimedia.org/wiki/File%3AMahela_batting_vs_England_in_his_final_ODI_in_Sri_Lanka.JPG
+- **players/muttiah-muralitharan.jpg** — File:Muralitharan bowling to Adam Gilchrist.jpg — CC BY 2.0 — by Rae Allen — https://commons.wikimedia.org/wiki/File%3AMuralitharan_bowling_to_Adam_Gilchrist.jpg
+- **players/brian-lara.jpg** — File:Brian Lara, Lord's Bicentenary Anniversary Match (2014) 04.jpg — CC BY 2.0 — by Paul Hudson — https://commons.wikimedia.org/wiki/File%3ABrian_Lara%2C_Lord%27s_Bicentenary_Anniversary_Match_%282014%29_04.jpg
+- **players/chris-gayle.jpg** — File:Chris Gayle, 2010 (1).jpg — CC BY-SA 2.0 — by paddynapper — https://commons.wikimedia.org/wiki/File%3AChris_Gayle%2C_2010_%281%29.jpg
+- **players/dwayne-bravo.jpg** — File:Dwayne Bravo 2010.jpg — CC BY-SA 3.0 — by Helenabella — https://commons.wikimedia.org/wiki/File%3ADwayne_Bravo_2010.jpg
+- **players/shakib-al-hasan.jpg** — File:Shakib Al Hasan (4) (cropped).jpg — CC BY-SA 4.0 — by Nurunnaby Chowdhury (Hasive) — https://commons.wikimedia.org/wiki/File%3AShakib_Al_Hasan_%284%29_%28cropped%29.jpg
+- **players/mushfiqur-rahim.jpg** — File:Mushfiqur Rahim batting against England at Lords in 2010, cropped.jpg — CC BY 2.0 — by Paul Hudson — https://commons.wikimedia.org/wiki/File%3AMushfiqur_Rahim_batting_against_England_at_Lords_in_2010%2C_cropped.jpg
+- **players/tamim-iqbal.jpg** — File:Tamim Iqbal Khan.jpg — CC BY 3.0 — by Cricfrenzy Tube — https://commons.wikimedia.org/wiki/File%3ATamim_Iqbal_Khan.jpg
+- **players/rashid-khan.jpg** — File:Rashid Khan.jpg — CC BY 3.0 — by Afghanistan Cricket Board — https://commons.wikimedia.org/wiki/File%3ARashid_Khan.jpg
+- **players/mohammad-nabi.jpg** — File:Mohammad Nabi with an Afghan-Australian fan in 2014.jpg — CC BY-SA 3.0 — by K Popal — https://commons.wikimedia.org/wiki/File%3AMohammad_Nabi_with_an_Afghan-Australian_fan_in_2014.jpg
+- **players/ibrahim-zadran.jpg** — File:Ibrahim Zadran.jpg — CC BY 3.0 — by Afghanistan Cricket Board — https://commons.wikimedia.org/wiki/File%3AIbrahim_Zadran.jpg
+- **players/brendan-taylor.jpg** — File:Cricket at Lord's (17165108401) (Brendon Taylor cropped).jpg — CC BY 2.0 — by DncnH — https://commons.wikimedia.org/wiki/File%3ACricket_at_Lord%27s_%2817165108401%29_%28Brendon_Taylor_cropped%29.jpg
+- **players/sikandar-raza.jpg** — File:Sikandar Raza 2022.jpg — CC BY-SA 4.0 — by Storm machine — https://commons.wikimedia.org/wiki/File%3ASikandar_Raza_2022.jpg
+- **players/kevin-obrien.jpg** — File:Kevin OBrien.jpg — CC BY-SA 3.0 — by Harrias — https://commons.wikimedia.org/wiki/File%3AKevin_OBrien.jpg
+- **players/paul-stirling.jpg** — File:Paul Stirling.jpg — CC BY-SA 3.0 — by Harrias — https://commons.wikimedia.org/wiki/File%3APaul_Stirling.jpg
+- **players/andrew-balbirnie.jpg** — File:Andrew Balbirnie 2022.jpg — CC BY-SA 4.0 — by Storm machine — https://commons.wikimedia.org/wiki/File%3AAndrew_Balbirnie_2022.jpg
