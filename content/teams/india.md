@@ -5,9 +5,9 @@ date: "2026-12-04"
 competition: "international"
 country: "India"
 excerpt: "Three T20 World Cups, two ODI World Cups and three Champions Trophies — India in December 2026, led by Gill and Iyer."
-image: "/images/trophy-celebration.jpg"
-imageAlt: "Australia celebrate winning the 2015 Cricket World Cup"
-imageCredit: "Storm Machine, CC BY-SA 4.0, via Wikimedia Commons"
+image: "/images/teams/india.jpg"
+imageAlt: "India celebrate with the trophy after the ODI against New Zealand in 2010"
+imageCredit: "Chubby Chandru, CC BY 2.0, via Wikimedia Commons"
 author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["india", "team india", "world cup", "shubman gill", "shreyas iyer"]
