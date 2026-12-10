@@ -84,7 +84,7 @@ All from Wikimedia Commons, free licences, saved under `public/images/teams/`. A
 - **teams/india.jpg** — File:India Vs New zealand One day International, 10 December 2010 (6160484672).jpg — CC BY 2.0 — by Chubby Chandru — https://commons.wikimedia.org/wiki/File%3AIndia_Vs_New_zealand_One_day_International%2C_10_December_2010_%286160484672%29.jpg
 - **teams/england.jpg** — File:England 2022 T20 Champions.jpg — CC BY-SA 4.0 — by Storm Machine — https://commons.wikimedia.org/wiki/File%3AEngland_2022_T20_Champions.jpg
 - **teams/new-zealand.jpg** — File:New Zealand cricket team, Shoaib Malik, Dunedin, NZ, 2009.jpg — CC BY-SA 3.0 — by Benchill — https://commons.wikimedia.org/wiki/File%3ANew_Zealand_cricket_team%2C_Shoaib_Malik%2C_Dunedin%2C_NZ%2C_2009.jpg
-- **teams/pakistan.jpg** — File:Ausvspak 2022.jpg — CC BY-SA 4.0 — by Ahmed Abdulbasit — https://commons.wikimedia.org/wiki/File%3AAusvspak_2022.jpg
+- **teams/pakistan.jpg** — File:PAKISTAN CRICKET TEAM TRAINING (4248285433).jpg — CC BY-SA 2.0 — by NAPARAZZI — https://commons.wikimedia.org/wiki/File%3APAKISTAN_CRICKET_TEAM_TRAINING_%284248285433%29.jpg
 - **teams/south-africa.jpg** — File:South African Cricket team 2008.jpg — Public domain — by PaddyBriggs — https://commons.wikimedia.org/wiki/File%3ASouth_African_Cricket_team_2008.jpg
 - **teams/sri-lanka.jpg** — File:Sri Lanka Cricket Team Practicing.jpg — CC BY-SA 3.0 — by Astronomyinertia — https://commons.wikimedia.org/wiki/File%3ASri_Lanka_Cricket_Team_Practicing.jpg
 - **teams/west-indies.jpg** — File:West Indies v Zimbabwe World Cup of Cricket The national anthems (16629621122).jpg — CC BY-SA 2.0 — by Percita — https://commons.wikimedia.org/wiki/File%3AWest_Indies_v_Zimbabwe_World_Cup_of_Cricket_The_national_anthems_%2816629621122%29.jpg
@@ -93,4 +93,4 @@ All from Wikimedia Commons, free licences, saved under `public/images/teams/`. A
 - **teams/zimbabwe.jpg** — File:PCC XI v Zimbabwe 2025 03.jpg — CC BY-SA 4.0 — by Castor722 — https://commons.wikimedia.org/wiki/File%3APCC_XI_v_Zimbabwe_2025_03.jpg
 - **teams/ireland.jpg** — File:Ireland vs Pakistan2.jpg — CC BY 2.0 — by p_a_h — https://commons.wikimedia.org/wiki/File%3AIreland_vs_Pakistan2.jpg
 
-Note: Pakistan's photo is a home match panorama (no freely licensed team-celebration photo exists on Commons) and Sri Lanka's is a practice shot — both are the best freely licensed team shots available; swap if better ones appear.
+Note: Sri Lanka's photo is a practice shot — the best freely licensed team shot on Commons; swap if a better one appears. Pakistan's photo was FIXED 10 Dec 2026 (was a Gaddafi Stadium match panorama; now two Pakistan players in green training kit at the SCG, 2010, NAPARAZZI, CC BY-SA 2.0).
