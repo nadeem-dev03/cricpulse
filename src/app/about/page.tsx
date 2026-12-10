@@ -24,6 +24,8 @@ export default function Page() {
 </ul>
 <h2>How we work</h2>
 <p>We discover stories through public RSS feeds from major cricket publishers and official announcements from boards and leagues. We never copy articles and never republish content automatically. Every story is written in our own words, from multiple sources, and every statistic is verified. Our full standards are in our <a href="/editorial-policy/">Editorial Policy</a>.</p>
+<h2>Owner</h2>
+<p>WC Stats Pro is owned and operated by Muhammad Nadeem. He built the website and is responsible for its editorial standards.</p>
 <h2>Independence</h2>
 <p>WC Stats Pro is independent. We are not affiliated with the ICC, the IPL, the PSL, the BBL, the CPL, the WPL, or any cricket board, team or player. Team names and competition names are used to report on the sport.</p></div>
     </div>

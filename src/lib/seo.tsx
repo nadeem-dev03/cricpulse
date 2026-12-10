@@ -8,6 +8,7 @@ export function organizationJsonLd() {
     url: SITE.url,
     description: SITE.description,
     logo: `${SITE.url}/images/logo.png`,
+    founder: { "@type": "Person", name: "Muhammad Nadeem" },
   };
 }
 
