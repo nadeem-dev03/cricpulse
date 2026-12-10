@@ -123,7 +123,7 @@ export default function ArticleCard({
             </span>
           </div>
           <h3
-            className={`mt-2 font-extrabold leading-snug tracking-tight text-navy-900 group-hover:text-pitch-700 ${
+            className={`mt-2 font-display text-3d-light leading-snug tracking-wide text-navy-900 ${
               large ? "text-xl sm:text-2xl" : "text-base sm:text-lg"
             }`}
           >

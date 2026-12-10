@@ -138,18 +138,31 @@ body {
   margin: 0 0 1.25rem;
 }
 .article-body h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
   font-size: 1.5rem;
   line-height: 1.3;
-  font-weight: 800;
   color: #0a2540;
+  text-shadow:
+    0 1px 0 #ffffff,
+    0 2px 0 #dbe7f3,
+    0 3px 0 #c3d5e8,
+    0 4px 10px rgba(10, 37, 64, 0.28);
   margin: 2rem 0 0.75rem;
-  letter-spacing: -0.01em;
 }
 .article-body h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0.01em;
   font-size: 1.2rem;
   line-height: 1.4;
-  font-weight: 700;
   color: #0a2540;
+  text-shadow:
+    0 1px 0 #ffffff,
+    0 2px 0 #dbe7f3,
+    0 3px 0 #c3d5e8,
+    0 4px 10px rgba(10, 37, 64, 0.28);
   margin: 1.6rem 0 0.6rem;
 }
 .article-body ul,

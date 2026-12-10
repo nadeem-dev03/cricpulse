@@ -27,7 +27,7 @@ export function PlayerCard({ player }: { player: ArticleMeta }) {
               </span>
             )}
           </div>
-          <h3 className="mt-2 text-lg font-extrabold leading-snug tracking-tight text-navy-900 group-hover:text-pitch-700">
+          <h3 className="mt-2 font-display text-3d-light text-lg leading-snug tracking-wide text-navy-900">
             {player.title}
           </h3>
           <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-ink-600">
@@ -69,7 +69,7 @@ export function TeamCard({ team }: { team: ArticleMeta }) {
               </span>
             )}
           </div>
-          <h3 className="mt-2 text-lg font-extrabold leading-snug tracking-tight text-navy-900 group-hover:text-pitch-700">
+          <h3 className="mt-2 font-display text-3d-light text-lg leading-snug tracking-wide text-navy-900">
             {team.title}
           </h3>
           <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-ink-600">
