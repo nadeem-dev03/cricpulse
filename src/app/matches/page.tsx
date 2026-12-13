@@ -4,7 +4,7 @@ import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Cricket Match Reports — Verified Results | ${SITE.name}`,
+  title: `Cricket Match Reports — Verified Results`,
   description: "Match reports with verified results, key moments and player of the match — only from official sources.",
   alternates: { canonical: `${SITE.url}/matches/` },
 };
