@@ -4,7 +4,7 @@ import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Cricket Teams — Squads, History & Honours | ${SITE.name}`,
+  title: `Cricket Teams — Squads, History & Honours`,
   description:
     "Team pages with squads, history, home grounds and honours for international sides and T20 league franchises.",
   alternates: { canonical: `${SITE.url}/teams/` },
