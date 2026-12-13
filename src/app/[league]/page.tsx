@@ -20,7 +20,7 @@ export async function generateMetadata({
   const l = leagueBySlug(league);
   if (!l) return {};
   return {
-    title: `${l.name} News, Reports & Analysis | ${SITE.name}`,
+    title: `${l.name} News, Reports & Analysis`,
     description: l.description,
     alternates: { canonical: `${SITE.url}/${l.slug}/` },
   };
