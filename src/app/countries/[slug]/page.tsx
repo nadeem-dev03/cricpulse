@@ -23,11 +23,11 @@ export async function generateMetadata({
   const c = countryBySlug(slug);
   if (!c) return {};
   return {
-    title: `${c.name} Cricket — Team, Leagues, Grounds & News | ${SITE.name}`,
+    title: `${c.name} Cricket — Team, Leagues, Grounds & News`,
     description: c.summary,
     alternates: { canonical: `${SITE.url}/countries/${c.slug}/` },
     openGraph: {
-      title: `${c.name} Cricket — Team, Leagues, Grounds & News | ${SITE.name}`,
+      title: `${c.name} Cricket — Team, Leagues, Grounds & News`,
       description: c.summary,
       url: `${SITE.url}/countries/${c.slug}/`,
       type: "website",
