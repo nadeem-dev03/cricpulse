@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Editorial Policy | ${SITE.name}`,
+  title: `Editorial Policy`,
   description: "WC Stats Pro Editorial Policy — how we report, verify and correct.",
   alternates: { canonical: `${SITE.url}/editorial-policy/` },
 };
