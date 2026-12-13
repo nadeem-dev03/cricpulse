@@ -4,7 +4,7 @@ import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Cricket Player Profiles | ${SITE.name}`,
+  title: `Cricket Player Profiles`,
   description:
     "Player profiles with career stories and verified records — from international stars to league specialists.",
   alternates: { canonical: `${SITE.url}/players/` },
