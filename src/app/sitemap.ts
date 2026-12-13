@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/countries/",
     ...CRICKET_COUNTRIES.map((c) => `/countries/${c.slug}/`),
     "/scores/",
+    "/search/",
     ...LEAGUES.map((l) => `/${l.slug}/`),
   ].map((p) => ({
     url: `${base}${p}`,
