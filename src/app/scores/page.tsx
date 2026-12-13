@@ -3,9 +3,10 @@ import Link from "next/link";
 import { JsonLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { LEAGUES, type LeagueEntry } from "@/data/leagues";
+import { formatDate, getAllArticles } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Live Scores, Fixtures, Results & Points Tables | WC Stats Pro",
+  title: "Live Scores, Fixtures, Results & Points Tables",
   description:
     "Live-score, fixture, result and points-table links for all 31 cricket leagues and tournaments — IPL, PSL, BBL, The Hundred, SA20, CPL and more. WC Stats Pro does not provide real-time scores; these are links to official sources.",
   alternates: { canonical: `${SITE.url}/scores/` },
@@ -97,6 +98,8 @@ function CompetitionCard({ league }: { league: LeagueEntry }) {
 }
 
 export default function ScoresPage() {
+  const latestResults = getAllArticles("matches").slice(0, 6);
+  const latestNews = getAllArticles("news").slice(0, 3);
   const leagues = LEAGUES.filter((l) => l.type === "league");
   const tournaments = LEAGUES.filter((l) => l.type === "tournament");
 
@@ -145,7 +148,52 @@ export default function ScoresPage() {
         </p>
       </div>
 
+
       <section className="mt-12">
+        <div className="flex items-end justify-between border-b-2 border-pitch-600 pb-3">
+          <h2 className="font-display text-3d-light text-xl tracking-wide text-navy-900 sm:text-2xl">
+            Latest results &amp; match reports
+          </h2>
+          <Link href="/matches/" className="text-sm font-bold text-pitch-700 hover:text-navy-900">
+            All match reports →
+          </Link>
+        </div>
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {latestResults.map((m) => (
+            <Link
+              key={m.slug}
+              href={`/matches/${m.slug}/`}
+              className="group flex flex-col rounded-2xl bg-navy-900 p-5 text-white shadow-md transition hover:bg-navy-800"
+            >
+              <div className="flex items-center justify-between">
+                <span className="rounded bg-pitch-600 px-2 py-0.5 text-[11px] font-black uppercase tracking-wider">
+                  Result
+                </span>
+                <span className="text-xs font-semibold text-white/60">{formatDate(m.date)}</span>
+              </div>
+              <h3 className="mt-3 flex-1 text-base font-extrabold leading-snug group-hover:text-pitch-100">
+                {m.title}
+              </h3>
+              <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-white/75">{m.excerpt}</p>
+              <span className="mt-4 text-sm font-bold text-pitch-400">Read the report →</span>
+            </Link>
+          ))}
+        </div>
+        <div className="mt-6 grid gap-3">
+          {latestNews.map((n) => (
+            <Link
+              key={n.slug}
+              href={`/news/${n.slug}/`}
+              className="flex items-center justify-between gap-4 rounded-xl border border-line bg-white px-5 py-3.5 shadow-sm transition hover:border-pitch-600"
+            >
+              <span className="font-bold leading-snug text-navy-900">{n.title}</span>
+              <span className="shrink-0 text-xs font-semibold text-ink-400">{formatDate(n.date)}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-14">
         <div className="flex items-end justify-between border-b-2 border-navy-900 pb-3">
           <h2 className="font-display text-3d-light text-xl tracking-wide text-navy-900 sm:text-2xl">
             Leagues
