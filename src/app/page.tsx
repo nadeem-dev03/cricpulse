@@ -7,7 +7,7 @@ import { LEAGUES, SITE } from "@/lib/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: `${SITE.name} — Cricket News, Reports, Players, Records & Guides`,
+  title: { absolute: `${SITE.name} — Cricket News, Reports, Players, Records & Guides` },
   description: SITE.description,
   alternates: { canonical: SITE.url },
 };
