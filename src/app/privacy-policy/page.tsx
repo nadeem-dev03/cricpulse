@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Privacy Policy | ${SITE.name}`,
+  title: `Privacy Policy`,
   description: "WC Stats Pro Privacy Policy — what data we collect and how we use it.",
   alternates: { canonical: `${SITE.url}/privacy-policy/` },
 };
