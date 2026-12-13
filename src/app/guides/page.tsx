@@ -4,7 +4,7 @@ import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Cricket Guides — Learn the Game | ${SITE.name}`,
+  title: `Cricket Guides — Learn the Game`,
   description: "Cricket Explained: rules, formats, the DLS method, rankings and cricket terms — clear guides for new and experienced fans.",
   alternates: { canonical: `${SITE.url}/guides/` },
 };
