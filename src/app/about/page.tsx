@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `About WC Stats Pro | ${SITE.name}`,
+  title: `About WC Stats Pro`,
   description: "About WC Stats Pro — independent cricket news, written originally and fact-checked.",
   alternates: { canonical: `${SITE.url}/about/` },
 };
