@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { NAV_LINKS, SITE } from "@/lib/site";
+import SearchBar from "@/components/SearchBar";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -72,6 +73,10 @@ export default function Header() {
             ))}
           </nav>
 
+          <div className="hidden w-56 shrink-0 xl:block">
+            <SearchBar compact />
+          </div>
+
           {/* Mobile menu button */}
           <button
             type="button"
@@ -90,6 +95,9 @@ export default function Header() {
             aria-label="Mobile"
             className="border-t border-white/10 bg-navy-900 px-4 pb-4 pt-2 lg:hidden"
           >
+            <div className="mb-3">
+              <SearchBar compact />
+            </div>
             <div className="grid grid-cols-2 gap-1 text-sm font-semibold">
               {NAV_LINKS.map((l) => (
                 <Link
