@@ -21,7 +21,7 @@ export async function generateMetadata({
   const c = countryBySlug(country);
   if (!c) return {};
   return {
-    title: `Cricket Leagues in ${c.name} | ${SITE.name}`,
+    title: `Cricket Leagues in ${c.name}`,
     description: `International cricket leagues from ${c.name} — ${c.blurb}`,
     alternates: { canonical: `${SITE.url}/leagues/country/${c.slug}/` },
   };
