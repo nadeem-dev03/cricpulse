@@ -4,7 +4,7 @@ import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Cricket Records — Most Runs, Wickets & Fastest Hundreds | ${SITE.name}`,
+  title: `Cricket Records — Most Runs, Wickets & Fastest Hundreds`,
   description: "Verified cricket records: most runs, most wickets, fastest hundreds, best bowling figures and more — with sources.",
   alternates: { canonical: `${SITE.url}/records/` },
 };
