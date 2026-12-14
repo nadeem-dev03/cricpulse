@@ -1,12 +1,84 @@
 {
   "redirects": [
-    { "source": "/teams/brazil", "destination": "/teams/", "permanent": true },
-    { "source": "/teams/cagliari-calcio", "destination": "/teams/", "permanent": true },
-    { "source": "/teams/hamburger-sv", "destination": "/teams/", "permanent": true },
-    { "source": "/teams/stade-rennais-fc-1901", "destination": "/teams/", "permanent": true },
-    { "source": "/teams/us-lecce", "destination": "/teams/", "permanent": true },
-    { "source": "/players/p-7cefb2a2", "destination": "/players/", "permanent": true },
-    { "source": "/players/p-9f0270e0", "destination": "/players/", "permanent": true },
-    { "source": "/matches/sv-werder-bremen-vs-sc-paderborn-07-2026-10-17", "destination": "/matches/", "permanent": true }
+    {
+      "source": "/teams/brazil",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/brazil/",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/cagliari-calcio",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/cagliari-calcio/",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/hamburger-sv",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/hamburger-sv/",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/stade-rennais-fc-1901",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/stade-rennais-fc-1901/",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/us-lecce",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/teams/us-lecce/",
+      "destination": "/teams/",
+      "permanent": true
+    },
+    {
+      "source": "/players/p-7cefb2a2",
+      "destination": "/players/",
+      "permanent": true
+    },
+    {
+      "source": "/players/p-7cefb2a2/",
+      "destination": "/players/",
+      "permanent": true
+    },
+    {
+      "source": "/players/p-9f0270e0",
+      "destination": "/players/",
+      "permanent": true
+    },
+    {
+      "source": "/players/p-9f0270e0/",
+      "destination": "/players/",
+      "permanent": true
+    },
+    {
+      "source": "/matches/sv-werder-bremen-vs-sc-paderborn-07-2026-10-17",
+      "destination": "/matches/",
+      "permanent": true
+    },
+    {
+      "source": "/matches/sv-werder-bremen-vs-sc-paderborn-07-2026-10-17/",
+      "destination": "/matches/",
+      "permanent": true
+    }
   ]
 }
