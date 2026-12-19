@@ -37,3 +37,17 @@ Tendulkar's career had one missing piece until 2011: a World Cup. India won the 
 ## Legacy
 
 Tendulkar was inducted into the ICC Hall of Fame in 2019. His records have stood for more than a decade since his retirement, and the combination of longevity, volume and consistency — 200 Tests, nearly 35,000 international runs — remains unmatched.
+
+## Frequently asked questions
+
+**How many international centuries did Sachin Tendulkar score?**
+100 — 51 in Test cricket and 49 in ODIs, the most by any player.
+
+**How many runs did Tendulkar score in Tests and ODIs?**
+15,921 Test runs in 200 matches and 18,426 ODI runs in 463 matches, both all-time records.
+
+**When did Sachin Tendulkar retire?**
+He retired from Test cricket in November 2013 at the Wankhede Stadium in Mumbai, ending a 24-year international career that began in Karachi in 1989.
+
+**Did Tendulkar win a World Cup?**
+Yes. India won the 2011 World Cup at home, beating Sri Lanka in the final; Tendulkar scored 482 runs in the tournament.
