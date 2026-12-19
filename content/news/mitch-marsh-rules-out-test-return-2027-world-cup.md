@@ -10,7 +10,7 @@ imageCredit: "Dimpal2026, CC0, via Wikimedia Commons"
 author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["australia", "mitch-marsh", "test-cricket", "world-cup-2027"]
-seoTitle: "Mitch Marsh Rules Out Test Return Before 2027 World Cup | WC Stats Pro"
+seoTitle: "Mitch Marsh Rules Out Test Return Before 2027 World Cup"
 seoDescription: "Mitch Marsh has ruled out a return to Test cricket ahead of the 2027 ODI World Cup, saying his focus is on white-ball cricket and time with his family."
 sources:
   - "https://www.icc-cricket.com/news/marsh-provides-update-on-potential-test-return-ahead-of-cwc27"
