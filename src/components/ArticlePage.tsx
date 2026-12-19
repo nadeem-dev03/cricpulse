@@ -42,6 +42,7 @@ export default function ArticlePage({
         updated: article.updated,
         excerpt: article.excerpt,
         author: article.author,
+        image: article.image ? `${SITE.url}${article.image}` : undefined,
       })} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
