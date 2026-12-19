@@ -7,7 +7,13 @@ export function organizationJsonLd() {
     name: SITE.name,
     url: SITE.url,
     description: SITE.description,
-    logo: `${SITE.url}/images/logo.png`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE.url}/icon-512.png`,
+      width: 512,
+      height: 512,
+    },
+    sameAs: ["https://twitter.com/wcstatspro"],
     founder: { "@type": "Person", name: "Muhammad Nadeem" },
   };
 }
@@ -20,6 +26,15 @@ export function websiteJsonLd() {
     url: SITE.url,
     description: SITE.description,
     inLanguage: "en",
+    publisher: { "@type": "NewsMediaOrganization", name: SITE.name, url: SITE.url },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${SITE.url}/search/?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
+    },
   };
 }
 
@@ -39,11 +54,12 @@ export function newsArticleJsonLd(a: {
     description: a.excerpt,
     datePublished: a.date,
     dateModified: a.updated ?? a.date,
-    author: { "@type": "Person", name: a.author },
+    author: { "@type": "Organization", name: a.author, url: `${SITE.url}/about/` },
     publisher: {
       "@type": "NewsMediaOrganization",
       name: SITE.name,
       url: SITE.url,
+      logo: { "@type": "ImageObject", url: `${SITE.url}/icon-512.png`, width: 512, height: 512 },
     },
     mainEntityOfPage: a.url,
     ...(a.image ? { image: [a.image] } : {}),
