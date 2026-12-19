@@ -10,7 +10,7 @@ imageCredit: "University of Sydney Archives, CC BY 4.0, via Wikimedia Commons"
 author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["icc", "womens-cricket", "champions-trophy", "india", "england", "south-africa"]
-seoTitle: "Women's Champions Trophy 2027 Schedule: India vs England Opener | WC Stats Pro"
+seoTitle: "Women's Champions Trophy 2027 Schedule: India vs England Opener"
 seoDescription: "The ICC has announced the schedule for the inaugural Women's Champions Trophy 2027 in India, with India opening against England on 14 February in Mumbai."
 sources:
   - "https://www.bcci.tv/webview/news/article/icc-womens-champions-trophy-2027-schedule-announced"
