@@ -10,7 +10,7 @@ imageCredit: "Anthony O'Neil, CC BY-SA 2.0, via Wikimedia Commons"
 author: "WC Stats Pro Editorial Team"
 featured: false
 tags: ["psl", "anuerin-donald", "psl-12", "auction", "england"]
-seoTitle: "Anuerin Donald Confirmed as PSL Direct Signing | WC Stats Pro"
+seoTitle: "Anuerin Donald Confirmed as PSL Direct Signing"
 seoDescription: "Anuerin Donald has been confirmed as a direct signing for PSL 12 and will enter the player auction on 23 January after skipping the IPL mini-auction."
 sources:
   - "https://www.cricinfo.com/story/anuerin-donald-confirmed-psl-direct-signing-ahead-auction-1565490"
