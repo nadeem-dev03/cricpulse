@@ -296,6 +296,8 @@ npm run build      # static export into out/
   verified Cricbuzz series page (no official BPL site exists). "All
   News" and "Match Reports" pills are kept. Main-nav links unchanged.
 
+- **SEO/AEO/GEO + favicon fix (19 Dec 2026):** favicon.ico rebuilt with a real 48x48 layer (was 16/32 only while declaring 48 — likely why Google showed no favicon); added /icon-48/96/192/512.png with explicit sizes, 180x180 apple-touch-icon, /manifest.webmanifest and /llms.txt; WebSite schema gained SearchAction, Organization/NewsArticle publisher logo + sameAs, article author is now Organization. Thin pages enriched with FAQ sections from their own verified facts: Sachin Tendulkar, Australia, Afghanistan. Google still needs to recrawl before the favicon appears in search results.
+
 ## Next.js 16 notes (learned the hard way)
 
 - `output: 'export'` + `cacheComponents` / `partialPrefetching` do **not**
