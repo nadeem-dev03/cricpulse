@@ -1,0 +1,19 @@
+# WC Stats Pro
+
+> WC Stats Pro (https://www.wcstatspro.com) publishes original cricket news, match reports, player profiles, team pages, records and educational guides covering the IPL, PSL, ICC events, BBL, CPL, WPL and international cricket. Every article is written by the WC Stats Pro Editorial Team, dated, and lists its sources. No live ball-by-ball scores; completed-match reports are published daily.
+
+## Main sections
+- [Latest cricket news](https://www.wcstatspro.com/news/)
+- [Match reports & latest results](https://www.wcstatspro.com/matches/)
+- [Scores page](https://www.wcstatspro.com/scores/)
+- [Player profiles](https://www.wcstatspro.com/players/)
+- [Team pages](https://www.wcstatspro.com/teams/)
+- [Cricket records](https://www.wcstatspro.com/records/)
+- [Cricket guides](https://www.wcstatspro.com/guides/)
+- [Leagues: IPL, PSL, ICC, BBL, CPL, WPL, International](https://www.wcstatspro.com/leagues/)
+- [Countries](https://www.wcstatspro.com/countries/)
+
+## About
+- [About WC Stats Pro](https://www.wcstatspro.com/about/)
+- [Editorial policy](https://www.wcstatspro.com/editorial-policy/)
+- [Contact](https://www.wcstatspro.com/contact/)
