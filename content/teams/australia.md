@@ -37,4 +37,15 @@ Australia play Test cricket across the country: the Melbourne Cricket Ground, th
 
 Australian cricket is built on fast bowling depth and hard, aggressive batting. From the great sides of the 2000s — Warne, McGrath, Ponting, Gilchrist — to the current generation, the pattern has held: pace attacks that hunt in packs, and batters who score quickly and put pressure back on the opposition.
 
+## Frequently asked questions
+
+**How many ODI World Cups has Australia won?**
+Six — more than any other team — along with the 2021 T20 World Cup and the 2023 World Test Championship.
+
+**Who captains Australia?**
+As of early December 2026, Pat Cummins captains the Test and ODI sides and Mitchell Marsh captains the T20I side, with Andrew McDonald as head coach.
+
+**Where does Australia play Test cricket?**
+Across the country, including the MCG in Melbourne, the SCG in Sydney, the Gabba in Brisbane, Adelaide Oval, Perth Stadium and Bellerive Oval in Hobart.
+
 *Squad and leadership details change between series. WC Stats Pro updates team pages when Cricket Australia announces new squads.*
