@@ -1,0 +1,13 @@
+{
+  "name": "WC Stats Pro",
+  "short_name": "WC Stats Pro",
+  "description": "Cricket news, match reports, player profiles, records and guides — IPL, PSL, ICC, BBL, CPL, WPL and international cricket.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a2540",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
