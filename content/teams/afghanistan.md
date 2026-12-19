@@ -36,3 +36,14 @@ Afghanistan have no home ground of their own. Their home internationals are play
 Afghanistan cricket is built on spin. Rashid Khan is one of the great T20 bowlers of all time, backed by Mujeeb Ur Rahman, Mohammad Nabi and Noor Ahmad, and the batting plays with a fearlessness that matches the team's story. The Atalans — Pashto for "heroes" — are the romantics of modern cricket, and the side every neutral wants to see win.
 
 *Squad and leadership details change between series. WC Stats Pro updates team pages when the ACB announces new squads.*
+
+## Frequently asked questions
+
+**When did Afghanistan become an ICC Full Member?**
+In 2017. They played their first Test match against India in Bengaluru in 2018.
+
+**What is Afghanistan's best World Cup result?**
+The semi-final of the 2024 T20 World Cup, where they beat Australia in the Super 8 before losing to South Africa.
+
+**Where does Afghanistan play its home matches?**
+Afghanistan have no home ground of their own; home internationals are staged in the UAE and India, most often Sharjah, Abu Dhabi and Greater Noida.
