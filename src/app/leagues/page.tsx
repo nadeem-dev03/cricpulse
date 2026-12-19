@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 import { LEAGUES } from "@/data/leagues";
 
 export const metadata: Metadata = {
-  title: "Global Cricket Leagues | WC Stats Pro",
+  title: "Global Cricket Leagues",
   description:
     "Every major international cricket league in one place — IPL, PSL, BBL, SA20, CPL, The Hundred, ILT20, MLC and more, plus ICC and Asia Cup tournaments. Teams, season, format and the latest verified news.",
   alternates: { canonical: `${SITE.url}/leagues/` },
