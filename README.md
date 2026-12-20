@@ -311,3 +311,5 @@ npm run build      # static export into out/
   fails the build, so every content folder needs at least one file.
 - Tailwind v4 CSS goes through the `@tailwindcss/turbopack` loader rule in
   `next.config.ts` (scaffold default — do not remove it).
+
+- **Header logo one line (20 Dec 2026):** logo no longer wraps into the nav on laptop widths — "WC Stats Pro" is nowrap/shrink-0 at 1.45rem, stacked "Cricket News & Guides" tagline removed from brand block (tagline remains in top bar), nav nowrap.
