@@ -313,3 +313,4 @@ npm run build      # static export into out/
   `next.config.ts` (scaffold default — do not remove it).
 
 - **Header logo one line (20 Dec 2026):** logo no longer wraps into the nav on laptop widths — "WC Stats Pro" is nowrap/shrink-0 at 1.45rem, stacked "Cricket News & Guides" tagline removed from brand block (tagline remains in top bar), nav nowrap.
+- **Navbar cleaned (20 Dec 2026):** removed IPL/PSL/ICC/BBL/CPL/WPL/International/Guides/Records from main nav (pages still live, linked via Leagues/footer); nav now News, Leagues, Countries, Scores, Teams, Players + Search.
