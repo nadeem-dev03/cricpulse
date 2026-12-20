@@ -37,30 +37,27 @@ export default function Header() {
       {/* Brand + nav */}
       <div className="bg-navy-900 text-white">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-          <Link href="/" className="flex items-center gap-2.5">
+          <Link href="/" className="flex shrink-0 items-center gap-2.5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/images/logo-icon.png"
               alt=""
               width={40}
               height={40}
-              className="h-10 w-10 rounded-lg"
+              className="h-10 w-10 shrink-0 rounded-lg"
             />
-            <span className="leading-none">
-              <span className="block font-display text-[1.7rem] leading-none tracking-wide">
-                <span className="text-3d-dark">WC Stats</span>
-                <span className="text-3d-accent"> Pro</span>
-              </span>
-              <span className="mt-0.5 block text-[11px] font-semibold uppercase tracking-[0.18em] text-navy-100">
-                Cricket News &amp; Guides
-              </span>
+            {/* One-line logo (20 Dec 2026): nowrap so it never wraps
+                into the nav; tagline lives in the top bar. */}
+            <span className="whitespace-nowrap font-display text-[1.45rem] leading-none tracking-wide">
+              <span className="text-3d-dark">WC Stats</span>
+              <span className="text-3d-accent"> Pro</span>
             </span>
           </Link>
 
           {/* Desktop nav */}
           <nav
             aria-label="Main"
-            className="hidden items-center gap-1 text-sm font-semibold lg:flex"
+            className="hidden min-w-0 items-center gap-0.5 whitespace-nowrap text-sm font-semibold lg:flex"
           >
             {NAV_LINKS.map((l) => (
               <Link
