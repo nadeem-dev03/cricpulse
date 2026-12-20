@@ -90,17 +90,8 @@ export const NAV_LINKS = [
   { href: "/leagues/", label: "Leagues" },
   { href: "/countries/", label: "Countries" },
   { href: "/scores/", label: "Scores" },
-  { href: "/ipl/", label: "IPL" },
-  { href: "/psl/", label: "PSL" },
-  { href: "/icc/", label: "ICC" },
-  { href: "/bbl/", label: "BBL" },
-  { href: "/cpl/", label: "CPL" },
-  { href: "/wpl/", label: "WPL" },
-  { href: "/international/", label: "International" },
-  { href: "/guides/", label: "Guides" },
-  { href: "/records/", label: "Records" },
-  { href: "/players/", label: "Players" },
   { href: "/teams/", label: "Teams" },
+  { href: "/players/", label: "Players" },
 ] as const;
 
 export function leagueBySlug(slug: string) {
