@@ -314,3 +314,10 @@ npm run build      # static export into out/
 
 - **Header logo one line (20 Dec 2026):** logo no longer wraps into the nav on laptop widths — "WC Stats Pro" is nowrap/shrink-0 at 1.45rem, stacked "Cricket News & Guides" tagline removed from brand block (tagline remains in top bar), nav nowrap.
 - **Navbar cleaned (20 Dec 2026):** removed IPL/PSL/ICC/BBL/CPL/WPL/International/Guides/Records from main nav (pages still live, linked via Leagues/footer); nav now News, Leagues, Countries, Scores, Teams, Players + Search.
+
+- **Daily news (24 Dec 2026):** Graeme Smith blacklist call on IPL–PSL
+  contract row (news, featured) + banner SVG; match reports: Strikers
+  beat Thunder by 4 wickets (BBL, 23 Dec), India beat Sri Lanka by 5
+  wickets in 1st T20I Rajkot (22 Dec, catch-up), New Zealand Women
+  3-0 ODI sweep over Bangladesh (23 Dec), Pakistan Women historic
+  first ODI series win in West Indies, 2-1 (20 Dec, catch-up).
