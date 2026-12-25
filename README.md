@@ -321,3 +321,9 @@ npm run build      # static export into out/
   wickets in 1st T20I Rajkot (22 Dec, catch-up), New Zealand Women
   3-0 ODI sweep over Bangladesh (23 Dec), Pakistan Women historic
   first ODI series win in West Indies, 2-1 (20 Dec, catch-up).
+- **Daily news (25 Dec 2026):** Australia four changes for Boxing Day Test
+  vs New Zealand — Murphy & Weatherald recalled, Cummins & Hazlewood
+  return (news, featured) + banner SVG; match reports: India beat Sri
+  Lanka by 30 runs in 2nd T20I Cuttack, series sealed 2-0 (24 Dec);
+  Melbourne Renegades beat Hobart Hurricanes by 6 wickets (DLS) in BBL
+  at Junction Oval (24 Dec).
