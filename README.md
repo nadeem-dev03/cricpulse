@@ -327,3 +327,8 @@ npm run build      # static export into out/
   Lanka by 30 runs in 2nd T20I Cuttack, series sealed 2-0 (24 Dec);
   Melbourne Renegades beat Hobart Hurricanes by 6 wickets (DLS) in BBL
   at Junction Oval (24 Dec).
+- **Daily news (26 Dec 2026):** Kyle Jamieson 100 Test wickets in 25
+  matches, equalling Sir Richard Hadlee's New Zealand record, on a
+  rain-hit Boxing Day at the MCG (Australia 81/3 at tea) (news,
+  featured) + banner SVG. No completed match since the previous run
+  (Christmas Day), so no new match report / scores card.
