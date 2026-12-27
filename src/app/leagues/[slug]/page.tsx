@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ArticleCard from "@/components/ArticleCard";
 import { getAllArticles, getAllNews, type ArticleMeta } from "@/lib/content";
-import { breadcrumbJsonLd, JsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, collectionPageJsonLd, sportsOrganizationJsonLd, JsonLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import {
   CRICKET_IMAGE_CREDITS,
@@ -30,6 +30,8 @@ export async function generateMetadata({
   return {
     title: `${l.name} — Teams, Season, Format & News`,
     description: l.description.slice(0, 155),
+    openGraph: { title: l.name + " — Teams, Season, Format & News", description: l.description.slice(0, 155), url: SITE.url + "/leagues/" + l.slug + "/", type: "website", images: [{ url: SITE.url + l.image }] },
+    twitter: { card: "summary_large_image", title: l.name + " — Teams, Season, Format & News", description: l.description.slice(0, 155), images: [SITE.url + l.image] },
     alternates: { canonical: `${SITE.url}/leagues/${l.slug}/`, languages: { en: `${SITE.url}/leagues/${l.slug}/`, "x-default": `${SITE.url}/leagues/${l.slug}/` } },
   };
 }
@@ -181,6 +183,8 @@ export default async function LeaguePage({
         ])}
       />
 
+      <JsonLd data={sportsOrganizationJsonLd({ name: league.name, url: SITE.url + "/leagues/" + league.slug + "/", description: league.description, foundingDate: league.founded, sameAs: league.officialWebsite, teams: league.teams?.map((t) => ({ name: t.name })) })} />
+      <JsonLd data={collectionPageJsonLd(league.name, SITE.url + "/leagues/" + league.slug + "/", league.description, [...news, ...reports].map((a) => ({ name: a.title, url: SITE.url + "/" + a.type + "/" + a.slug + "/" })))} />
       <nav aria-label="Breadcrumb" className="text-xs font-semibold text-ink-400">
         <Link href="/" className="hover:text-pitch-700">
           Home

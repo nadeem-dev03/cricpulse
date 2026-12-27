@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ArticleCard from "@/components/ArticleCard";
 import { getAllArticles, getAllNews, type ArticleMeta } from "@/lib/content";
-import { breadcrumbJsonLd, faqJsonLd, JsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, collectionPageJsonLd, faqJsonLd, sportsOrganizationJsonLd, sportsTeamJsonLd, JsonLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { countryBySlug, COUNTRIES, type CountryEntry } from "@/data/countries";
 import { LEAGUES } from "@/data/leagues";
@@ -137,6 +137,9 @@ export default async function CountryPage({
         ])}
       />
       <JsonLd data={faqJsonLd(country.faqs)} />
+      <JsonLd data={collectionPageJsonLd(country.name + " Cricket", SITE.url + "/countries/" + country.slug + "/", country.summary, [...news, ...reports].map((a) => ({ name: a.title, url: SITE.url + "/" + a.type + "/" + a.slug + "/" })))} />
+      <JsonLd data={sportsOrganizationJsonLd({ name: country.board, url: country.boardUrl ?? SITE.url + "/countries/" + country.slug + "/", description: country.summary, sameAs: country.boardUrl })} />
+      <JsonLd data={sportsTeamJsonLd({ name: country.name + " national cricket team", url: SITE.url + "/countries/" + country.slug + "/", description: country.summary, country: country.name })} />
 
       <nav aria-label="Breadcrumb" className="text-xs font-semibold text-ink-400">
         <Link href="/" className="hover:text-pitch-700">

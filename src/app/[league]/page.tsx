@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import ArticleCard from "@/components/ArticleCard";
 import { getAllArticles, getNewsByCompetition } from "@/lib/content";
 import { LEAGUES, leagueBySlug, SITE } from "@/lib/site";
+import { JsonLd, breadcrumbJsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -41,6 +42,9 @@ export default async function LeagueHubPage({
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", url: SITE.url }, { name: l.name, url: SITE.url + "/" + l.slug + "/" }])} />
+      <JsonLd data={collectionPageJsonLd(l.name + " News, Reports & Analysis", SITE.url + "/" + l.slug + "/", l.description, [...news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })), ...guides.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" }))])} />
+      <JsonLd data={itemListJsonLd([...news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })), ...guides.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" }))], l.name)} />
       <nav aria-label="Breadcrumb" className="text-xs font-semibold text-ink-400">
         <Link href="/" className="hover:text-pitch-700">
           Home

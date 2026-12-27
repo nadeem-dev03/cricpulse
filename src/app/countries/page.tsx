@@ -28,6 +28,7 @@ export default function CountriesIndexPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <JsonLd data={itemList} />
+      <JsonLd data={collectionPageJsonLd("Cricket Countries", SITE.url + "/countries/", "Cricket by country: boards, national teams, leagues and news.", COUNTRIES.map((c) => ({ name: c.name + " Cricket", url: SITE.url + "/countries/" + c.slug + "/" })))} />
       <nav aria-label="Breadcrumb" className="text-xs font-semibold text-ink-400">
         <Link href="/" className="hover:text-pitch-700">
           Home

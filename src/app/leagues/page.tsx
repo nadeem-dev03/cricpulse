@@ -29,6 +29,7 @@ export default function LeaguesIndexPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <JsonLd data={itemList} />
+      <JsonLd data={collectionPageJsonLd("Global Cricket Leagues", SITE.url + "/leagues/", "Every major international cricket league in one place.", LEAGUES.map((l) => ({ name: l.name, url: SITE.url + "/leagues/" + l.slug + "/" })))} />
       <nav aria-label="Breadcrumb" className="text-xs font-semibold text-ink-400">
         <Link href="/" className="hover:text-pitch-700">
           Home
