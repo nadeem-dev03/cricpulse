@@ -14,9 +14,10 @@ export const metadata: Metadata = {
 export default function NewsIndexPage() {
   const news = getAllNews();
   return (
-    <JsonLd data={collectionPageJsonLd("Cricket News", SITE.url + "/news/", "Latest cricket news and reports.", news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })))} />
+    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+      <JsonLd data={collectionPageJsonLd("Cricket News", SITE.url + "/news/", "Latest cricket news and reports.", news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })))} />
       <JsonLd data={itemListJsonLd(news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })), "Cricket News")} />
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+
       <h1 className="font-display text-3d-light text-3xl tracking-wide text-navy-900">
         Latest cricket news
       </h1>

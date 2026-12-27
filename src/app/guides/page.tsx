@@ -13,9 +13,10 @@ export const metadata: Metadata = {
 export default function Page() {
   const items = getAllArticles("guides");
   return (
-    <JsonLd data={collectionPageJsonLd("Cricket Guides", SITE.url + "/guides/", "Cricket Explained: rules, formats, the DLS method, rankings and cricket terms.", items.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" })))} />
+    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+      <JsonLd data={collectionPageJsonLd("Cricket Guides", SITE.url + "/guides/", "Cricket Explained: rules, formats, the DLS method, rankings and cricket terms.", items.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" })))} />
       <JsonLd data={itemListJsonLd(items.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" })), "Cricket Guides")} />
-      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+
       <h1 className="font-display text-3d-light text-3xl tracking-wide text-navy-900">
         Guides
       </h1>

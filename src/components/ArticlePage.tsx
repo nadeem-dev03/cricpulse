@@ -55,7 +55,8 @@ export default function ArticlePage({
         tags: article.tags,
         competition: article.competition,
         category: sectionLabel,
-      })} />
+        })} />)}
+
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
       {/* Breadcrumb */}
