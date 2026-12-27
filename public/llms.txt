@@ -13,7 +13,70 @@
 - [Leagues: IPL, PSL, ICC, BBL, CPL, WPL, International](https://www.wcstatspro.com/leagues/)
 - [Countries](https://www.wcstatspro.com/countries/)
 
+## Coverage
+
+Worldwide coverage: India (IPL/WPL), Pakistan (PSL), Australia (BBL/WBBL), England (The Hundred/Vitality Blast), Bangladesh (BPL), South Africa (SA20), Sri Lanka (LPL), Nepal (NPL), USA (MLC), UAE (ILT20/Abu Dhabi T10), West Indies (CPL), New Zealand (Super Smash), Afghanistan (Shpageeza), Belgium (EUT20 Belgium), and ICC/ACC tournaments.
+
+## Leagues & Tournaments
+
+- [Indian Premier League](https://www.wcstatspro.com/leagues/ipl/)
+- [Women's Premier League](https://www.wcstatspro.com/leagues/wpl/)
+- [Pakistan Super League](https://www.wcstatspro.com/leagues/psl/)
+- [Big Bash League](https://www.wcstatspro.com/leagues/bbl/)
+- [Women's Big Bash League](https://www.wcstatspro.com/leagues/wbbl/)
+- [The Hundred](https://www.wcstatspro.com/leagues/the-hundred/)
+- [Women's Hundred](https://www.wcstatspro.com/leagues/womens-hundred/)
+- [Vitality Blast](https://www.wcstatspro.com/leagues/vitality-blast/)
+- [Bangladesh Premier League](https://www.wcstatspro.com/leagues/bpl/)
+- [SA20](https://www.wcstatspro.com/leagues/sa20/)
+- [CSA T20 Challenge](https://www.wcstatspro.com/leagues/csa-t20-challenge/)
+- [Lanka Premier League](https://www.wcstatspro.com/leagues/lpl/)
+- [Nepal Premier League](https://www.wcstatspro.com/leagues/npl/)
+- [Major League Cricket](https://www.wcstatspro.com/leagues/major-league-cricket/)
+- [International League T20](https://www.wcstatspro.com/leagues/ilt20/)
+- [Abu Dhabi T10 League](https://www.wcstatspro.com/leagues/abu-dhabi-t10/)
+- [Caribbean Premier League](https://www.wcstatspro.com/leagues/caribbean-premier-league/)
+- [Women's Caribbean Premier League](https://www.wcstatspro.com/leagues/womens-caribbean-premier-league/)
+- [Super Smash](https://www.wcstatspro.com/leagues/super-smash/)
+- [Shpageeza Cricket League](https://www.wcstatspro.com/leagues/shpageeza/)
+- [EUT20 Belgium](https://www.wcstatspro.com/leagues/eut20-belgium/)
+- [ICC Men's T20 World Cup](https://www.wcstatspro.com/leagues/icc-mens-t20-world-cup/)
+- [ICC Women's T20 World Cup](https://www.wcstatspro.com/leagues/icc-womens-t20-world-cup/)
+- [ICC Cricket World Cup](https://www.wcstatspro.com/leagues/icc-cricket-world-cup/)
+- [ICC Women's Cricket World Cup](https://www.wcstatspro.com/leagues/icc-womens-cricket-world-cup/)
+- [ICC World Test Championship](https://www.wcstatspro.com/leagues/icc-world-test-championship/)
+- [ICC Champions Trophy](https://www.wcstatspro.com/leagues/icc-champions-trophy/)
+- [Asia Cup](https://www.wcstatspro.com/leagues/asia-cup/)
+- [ACC Men's Emerging Teams Asia Cup](https://www.wcstatspro.com/leagues/acc-mens-emerging-teams-asia-cup/)
+- [ACC Women's Asia Cup](https://www.wcstatspro.com/leagues/acc-womens-asia-cup/)
+- [ICC Under-19 World Cup](https://www.wcstatspro.com/leagues/icc-under-19-world-cup/)
+
+## Countries
+
+- [India Cricket](https://www.wcstatspro.com/countries/india/)
+- [Pakistan Cricket](https://www.wcstatspro.com/countries/pakistan/)
+- [Australia Cricket](https://www.wcstatspro.com/countries/australia/)
+- [England Cricket](https://www.wcstatspro.com/countries/england/)
+- [South Africa Cricket](https://www.wcstatspro.com/countries/south-africa/)
+- [New Zealand Cricket](https://www.wcstatspro.com/countries/new-zealand/)
+- [Sri Lanka Cricket](https://www.wcstatspro.com/countries/sri-lanka/)
+- [Bangladesh Cricket](https://www.wcstatspro.com/countries/bangladesh/)
+- [Afghanistan Cricket](https://www.wcstatspro.com/countries/afghanistan/)
+- [West Indies Cricket](https://www.wcstatspro.com/countries/west-indies/)
+- [Ireland Cricket](https://www.wcstatspro.com/countries/ireland/)
+- [Zimbabwe Cricket](https://www.wcstatspro.com/countries/zimbabwe/)
+- [Netherlands Cricket](https://www.wcstatspro.com/countries/netherlands/)
+- [Scotland Cricket](https://www.wcstatspro.com/countries/scotland/)
+- [Nepal Cricket](https://www.wcstatspro.com/countries/nepal/)
+- [United States Cricket](https://www.wcstatspro.com/countries/usa/)
+- [Canada Cricket](https://www.wcstatspro.com/countries/canada/)
+- [United Arab Emirates Cricket](https://www.wcstatspro.com/countries/uae/)
+- [Oman Cricket](https://www.wcstatspro.com/countries/oman/)
+- [Namibia Cricket](https://www.wcstatspro.com/countries/namibia/)
+- [Papua New Guinea Cricket](https://www.wcstatspro.com/countries/papua-new-guinea/)
+
 ## About
+
 - [About WC Stats Pro](https://www.wcstatspro.com/about/)
 - [Editorial policy](https://www.wcstatspro.com/editorial-policy/)
 - [Contact](https://www.wcstatspro.com/contact/)

@@ -22,7 +22,7 @@ export async function generateMetadata({
   return {
     title: `${l.name} News, Reports & Analysis`,
     description: l.description,
-    alternates: { canonical: `${SITE.url}/${l.slug}/` },
+    alternates: { canonical: `${SITE.url}/${l.slug}/`, languages: { en: `${SITE.url}/${l.slug}/`, "x-default": `${SITE.url}/${l.slug}/` } },
   };
 }
 

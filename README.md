@@ -50,6 +50,16 @@ npm run build      # static export into out/
 - **Direct way:** add a Markdown file under `content/<type>/` following
   [CONTENT_GUIDE.md](CONTENT_GUIDE.md), commit, and push to `main`.
 
+## Changelog
+
+### 2026-12-27 — SEO, schema & internal linking
+
+- Added ItemList, CollectionPage, SportsOrganization, ProfilePage/Person and SportsTeam JSON-LD helpers; enriched NewsArticle (keywords, articleSection, speakable, isAccessibleForFree) and Organization (contactPoint, areaServed, knowsAbout).
+- Cross-type related content (news, matches, players, teams, guides, records) scored by shared tags, same competition, then recency; article pages show 6 related items and an Explore internal-links section.
+- League, country, competition-hub and index pages emit CollectionPage/ItemList (plus SportsOrganization/SportsTeam where applicable); league pages add Open Graph/Twitter metadata.
+- Hreflang alternates (en + x-default) on all pages and content-language en in the root layout.
+- Robots explicitly allows GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended and CCBot; llms.txt lists all 31 leagues/tournaments and 21 countries.
+
 ## Domain status (9 December 2026)
 
 - `cricpulse.com` is **taken** (registered at GoDaddy).

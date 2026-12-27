@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: `About Us`,
   description: "About WC Stats Pro — independent cricket news, written originally and fact-checked.",
-  alternates: { canonical: `${SITE.url}/about/` },
+  alternates: { canonical: `${SITE.url}/about/`, languages: { en: `${SITE.url}/about/`, "x-default": `${SITE.url}/about/` } },
 };
 
 export default function Page() {

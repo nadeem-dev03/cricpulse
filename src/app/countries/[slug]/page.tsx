@@ -25,7 +25,7 @@ export async function generateMetadata({
   return {
     title: `${c.name} Cricket — Team, Leagues, Grounds & News`,
     description: c.summary,
-    alternates: { canonical: `${SITE.url}/countries/${c.slug}/` },
+    alternates: { canonical: `${SITE.url}/countries/${c.slug}/`, languages: { en: `${SITE.url}/countries/${c.slug}/`, "x-default": `${SITE.url}/countries/${c.slug}/` } },
     openGraph: {
       title: `${c.name} Cricket — Team, Leagues, Grounds & News`,
       description: c.summary,

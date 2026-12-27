@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { PlayerCard } from "@/components/SectionCards";
 import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { JsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: `Cricket Player Profiles`,
   description:
     "Player profiles with career stories and verified records — from international stars to league specialists.",
-  alternates: { canonical: `${SITE.url}/players/` },
+  alternates: { canonical: `${SITE.url}/players/`, languages: { en: `${SITE.url}/players/`, "x-default": `${SITE.url}/players/` } },
 };
 
 export default function PlayersIndexPage() {
@@ -16,6 +17,8 @@ export default function PlayersIndexPage() {
   const rest = players.slice(1);
   return (
     <div>
+      <JsonLd data={collectionPageJsonLd("Cricket Players", SITE.url + "/players/", "Player profiles with verified stats, roles and career highlights.", players.map((a) => ({ name: a.title, url: SITE.url + "/players/" + a.slug + "/" })))} />
+      <JsonLd data={itemListJsonLd(players.map((a) => ({ name: a.title, url: SITE.url + "/players/" + a.slug + "/" })), "Cricket Players")} />
       {/* Section hero */}
       <section className="bg-navy-900 text-white">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">

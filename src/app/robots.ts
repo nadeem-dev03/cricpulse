@@ -12,6 +12,10 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/admin/"],
       },
+      {
+        userAgent: ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Applebot-Extended", "CCBot"],
+        allow: "/",
+      },
     ],
     sitemap: [`${SITE.url}/sitemap.xml`, `${SITE.url}/news-sitemap.xml`],
   };

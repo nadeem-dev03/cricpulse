@@ -3,7 +3,9 @@ import type { Article, ArticleMeta, ContentType } from "@/lib/content";
 import { formatDate, getRelated } from "@/lib/content";
 import { CoverArt, CompetitionBadge } from "@/components/ArticleCard";
 import ArticleCard from "@/components/ArticleCard";
-import { JsonLd, breadcrumbJsonLd, newsArticleJsonLd } from "@/lib/seo";
+import { JsonLd, breadcrumbJsonLd, newsArticleJsonLd, personJsonLd, sportsTeamJsonLd } from "@/lib/seo";
+import { LEAGUES as ALL_LEAGUES, leagueBySlug } from "@/data/leagues";
+import { COUNTRIES } from "@/data/countries";
 import { SITE } from "@/lib/site";
 
 export function articleUrl(type: ContentType, slug: string) {
@@ -25,7 +27,9 @@ export default function ArticlePage({
   sectionLabel: string;
   sectionHref: string;
 }) {
-  const related = getRelated(article, 3);
+  const related = getRelated(article, 6);
+  const leagueEntry = article.competition ? leagueBySlug(article.competition) ?? ALL_LEAGUES.find((l) => l.hubSlug === article.competition) : article.league ? ALL_LEAGUES.find((l) => l.name === article.league || l.short === article.league) : undefined;
+  const countryEntry = article.country ? COUNTRIES.find((c) => c.slug === article.country!.toLowerCase().replace(/\s+/g, "-") || c.name.toLowerCase() === article.country!.toLowerCase()) : undefined;
   const url = articleUrl(type, article.slug);
   const crumbs = [
     { name: "Home", url: SITE.url },
@@ -35,6 +39,11 @@ export default function ArticlePage({
 
   return (
     <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6">
+      {type === "players" ? (
+        <JsonLd data={personJsonLd({ name: article.title, url, description: article.excerpt, country: article.country, role: article.role, image: article.image ? SITE.url + article.image : undefined, date: article.date, updated: article.updated })} />
+      ) : type === "teams" ? (
+        <JsonLd data={sportsTeamJsonLd({ name: article.title, url, description: article.excerpt, country: article.country, league: article.league, image: article.image ? SITE.url + article.image : undefined })} />
+      ) : (
       <JsonLd data={newsArticleJsonLd({
         title: article.title,
         url,
@@ -42,7 +51,10 @@ export default function ArticlePage({
         updated: article.updated,
         excerpt: article.excerpt,
         author: article.author,
-        image: article.image ? `${SITE.url}${article.image}` : undefined,
+        image: article.image ? SITE.url + article.image : undefined,
+        tags: article.tags,
+        competition: article.competition,
+        category: sectionLabel,
       })} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
@@ -69,7 +81,7 @@ export default function ArticlePage({
       <h1 className="font-display text-3d-light mt-4 text-3xl leading-[1.1] tracking-wide text-navy-900 sm:text-4xl">
         {article.title}
       </h1>
-      <p className="mt-4 text-lg leading-relaxed text-ink-600">
+      <p className="article-lead mt-4 text-lg leading-relaxed text-ink-600">
         {article.excerpt}
       </p>
 
@@ -137,6 +149,19 @@ export default function ArticlePage({
         </section>
       )}
 
+      {/* Explore */}
+      <section className="mt-12">
+        <h2 className="font-display text-3d-light border-b-2 border-navy-900 pb-3 text-xl tracking-wide text-navy-900">Explore</h2>
+        <ul className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
+          {leagueEntry && (<li><Link href={"/leagues/" + leagueEntry.slug + "/"} className="rounded-full bg-navy-50 px-3 py-1.5 text-pitch-700 hover:text-navy-900">{leagueEntry.name}</Link></li>)}
+          {countryEntry && (<li><Link href={"/countries/" + countryEntry.slug + "/"} className="rounded-full bg-navy-50 px-3 py-1.5 text-pitch-700 hover:text-navy-900">{countryEntry.name} Cricket</Link></li>)}
+          <li><Link href="/leagues/" className="rounded-full bg-navy-50 px-3 py-1.5 text-pitch-700 hover:text-navy-900">Leagues</Link></li>
+          <li><Link href="/countries/" className="rounded-full bg-navy-50 px-3 py-1.5 text-pitch-700 hover:text-navy-900">Countries</Link></li>
+          <li><Link href="/players/" className="rounded-full bg-navy-50 px-3 py-1.5 text-pitch-700 hover:text-navy-900">Players</Link></li>
+          <li><Link href="/teams/" className="rounded-full bg-navy-50 px-3 py-1.5 text-pitch-700 hover:text-navy-900">Teams</Link></li>
+        </ul>
+      </section>
+
       {/* Related */}
       {related.length > 0 && (
         <section className="mt-12">
@@ -146,9 +171,9 @@ export default function ArticlePage({
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((r: ArticleMeta) => (
               <ArticleCard
-                key={r.slug}
+                key={r.type + "-" + r.slug}
                 article={r}
-                href={`/news/${r.slug}/`}
+                href={"/" + r.type + "/" + r.slug + "/"}
               />
             ))}
           </div>

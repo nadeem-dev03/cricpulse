@@ -23,7 +23,7 @@ export async function generateMetadata({
   return {
     title: `Cricket Leagues in ${c.name}`,
     description: `International cricket leagues from ${c.name} — ${c.blurb}`,
-    alternates: { canonical: `${SITE.url}/leagues/country/${c.slug}/` },
+    alternates: { canonical: `${SITE.url}/leagues/country/${c.slug}/`, languages: { en: `${SITE.url}/leagues/country/${c.slug}/`, "x-default": `${SITE.url}/leagues/country/${c.slug}/` } },
   };
 }
 

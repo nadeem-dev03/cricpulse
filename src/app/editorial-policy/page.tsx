@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Editorial Policy`,
   description: "WC Stats Pro Editorial Policy — how we report, verify and correct.",
-  alternates: { canonical: `${SITE.url}/editorial-policy/` },
+  alternates: { canonical: `${SITE.url}/editorial-policy/`, languages: { en: `${SITE.url}/editorial-policy/`, "x-default": `${SITE.url}/editorial-policy/` } },
 };
 
 export default function Page() {

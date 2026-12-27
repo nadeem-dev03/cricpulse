@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Contact Us`,
   description: "Contact the WC Stats Pro editorial team — corrections, tips, feedback and partnerships.",
-  alternates: { canonical: `${SITE.url}/contact/` },
+  alternates: { canonical: `${SITE.url}/contact/`, languages: { en: `${SITE.url}/contact/`, "x-default": `${SITE.url}/contact/` } },
 };
 
 export default function Page() {

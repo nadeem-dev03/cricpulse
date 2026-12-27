@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: { absolute: `${SITE.name} — Cricket News, Reports, Players, Records & Guides` },
   description: SITE.description,
-  alternates: { canonical: SITE.url },
+  alternates: { canonical: SITE.url, languages: { en: SITE.url, "x-default": SITE.url } },
 };
 
 export default function HomePage() {

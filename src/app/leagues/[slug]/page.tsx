@@ -30,7 +30,7 @@ export async function generateMetadata({
   return {
     title: `${l.name} — Teams, Season, Format & News`,
     description: l.description.slice(0, 155),
-    alternates: { canonical: `${SITE.url}/leagues/${l.slug}/` },
+    alternates: { canonical: `${SITE.url}/leagues/${l.slug}/`, languages: { en: `${SITE.url}/leagues/${l.slug}/`, "x-default": `${SITE.url}/leagues/${l.slug}/` } },
   };
 }
 

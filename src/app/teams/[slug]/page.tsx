@@ -24,7 +24,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: { canonical: url, languages: { en: url, "x-default": url } },
     openGraph: {
       type: "article",
       title,

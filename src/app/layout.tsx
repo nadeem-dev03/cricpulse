@@ -26,6 +26,7 @@ const anton = Anton({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
+  other: { "content-language": "en" },
   title: {
     default: `${SITE.name} — Cricket News, Reports, Players, Records & Guides`,
     template: `%s | ${SITE.name}`,
@@ -81,7 +82,7 @@ export const metadata: Metadata = {
     description: SITE.description,
     images: ["/images/logo-og.jpg"],
   },
-  alternates: { canonical: SITE.url },
+  alternates: { canonical: SITE.url, languages: { en: SITE.url, "x-default": SITE.url } },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

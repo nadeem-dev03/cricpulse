@@ -2,17 +2,20 @@ import type { Metadata } from "next";
 import ArticleCard from "@/components/ArticleCard";
 import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { JsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: `Cricket Guides — Learn the Game`,
   description: "Cricket Explained: rules, formats, the DLS method, rankings and cricket terms — clear guides for new and experienced fans.",
-  alternates: { canonical: `${SITE.url}/guides/` },
+  alternates: { canonical: `${SITE.url}/guides/`, languages: { en: `${SITE.url}/guides/`, "x-default": `${SITE.url}/guides/` } },
 };
 
 export default function Page() {
   const items = getAllArticles("guides");
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+    <JsonLd data={collectionPageJsonLd("Cricket Guides", SITE.url + "/guides/", "Cricket Explained: rules, formats, the DLS method, rankings and cricket terms.", items.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" })))} />
+      <JsonLd data={itemListJsonLd(items.map((a) => ({ name: a.title, url: SITE.url + "/guides/" + a.slug + "/" })), "Cricket Guides")} />
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <h1 className="font-display text-3d-light text-3xl tracking-wide text-navy-900">
         Guides
       </h1>

@@ -115,14 +115,19 @@ export function getRelated(
   current: ArticleMeta,
   count = 3
 ): ArticleMeta[] {
-  const pool = getAllNews().filter((a) => a.slug !== current.slug);
-  const sameCompetition = pool.filter(
-    (a) => a.competition && a.competition === current.competition
-  );
-  const rest = pool.filter(
-    (a) => !(a.competition && a.competition === current.competition)
-  );
-  return [...sameCompetition, ...rest].slice(0, count);
+  const types: ContentType[] = ["news", "matches", "players", "teams", "guides", "records"];
+  const currentTags = new Set((current.tags ?? []).map((t) => t.toLowerCase()));
+  return types
+    .flatMap((type) => getAllArticles(type))
+    .filter((a) => !(a.type === current.type && a.slug === current.slug))
+    .map((a) => {
+      const sharedTags = (a.tags ?? []).filter((t) => currentTags.has(t.toLowerCase())).length;
+      const sameCompetition = a.competition && current.competition && a.competition === current.competition ? 1 : 0;
+      return { a, score: sharedTags * 100 + sameCompetition * 10 };
+    })
+    .sort((x, y) => y.score - x.score || (x.a.date < y.a.date ? 1 : x.a.date > y.a.date ? -1 : 0))
+    .slice(0, count)
+    .map(({ a }) => a);
 }
 
 export function formatDate(iso: string): string {

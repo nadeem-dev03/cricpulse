@@ -4,7 +4,7 @@ import { SITE } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Disclaimer`,
   description: "WC Stats Pro Disclaimer — accuracy, sources and limits of our content.",
-  alternates: { canonical: `${SITE.url}/disclaimer/` },
+  alternates: { canonical: `${SITE.url}/disclaimer/`, languages: { en: `${SITE.url}/disclaimer/`, "x-default": `${SITE.url}/disclaimer/` } },
 };
 
 export default function Page() {

@@ -2,18 +2,21 @@ import type { Metadata } from "next";
 import ArticleCard from "@/components/ArticleCard";
 import { getAllNews } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { JsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: `Latest Cricket News`,
   description:
     "The latest original cricket news — IPL, PSL, ICC events, BBL, CPL, WPL and international cricket, reported and fact-checked by WC Stats Pro.",
-  alternates: { canonical: `${SITE.url}/news/` },
+  alternates: { canonical: `${SITE.url}/news/`, languages: { en: `${SITE.url}/news/`, "x-default": `${SITE.url}/news/` } },
 };
 
 export default function NewsIndexPage() {
   const news = getAllNews();
   return (
-    <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+    <JsonLd data={collectionPageJsonLd("Cricket News", SITE.url + "/news/", "Latest cricket news and reports.", news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })))} />
+      <JsonLd data={itemListJsonLd(news.map((a) => ({ name: a.title, url: SITE.url + "/news/" + a.slug + "/" })), "Cricket News")} />
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
       <h1 className="font-display text-3d-light text-3xl tracking-wide text-navy-900">
         Latest cricket news
       </h1>

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Live Scores, Fixtures, Results & Points Tables",
   description:
     "Live-score, fixture, result and points-table links for all 31 cricket leagues and tournaments — IPL, PSL, BBL, The Hundred, SA20, CPL and more. WC Stats Pro does not provide real-time scores; these are links to official sources.",
-  alternates: { canonical: `${SITE.url}/scores/` },
+  alternates: { canonical: `${SITE.url}/scores/`, languages: { en: `${SITE.url}/scores/`, "x-default": `${SITE.url}/scores/` } },
 };
 
 function ScoreButtons({ league }: { league: LeagueEntry }) {

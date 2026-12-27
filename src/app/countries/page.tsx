@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CountriesExplorer from "@/components/CountriesExplorer";
-import { JsonLd } from "@/lib/seo";
+import { JsonLd, collectionPageJsonLd } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { COUNTRIES } from "@/data/countries";
 
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "Global Cricket Countries",
   description:
     "Every major cricket-playing country in one place — India, Pakistan, Australia, England, South Africa, New Zealand and 15 more. National teams, domestic leagues, famous grounds, tournaments and the latest verified news.",
-  alternates: { canonical: `${SITE.url}/countries/` },
+  alternates: { canonical: `${SITE.url}/countries/`, languages: { en: `${SITE.url}/countries/`, "x-default": `${SITE.url}/countries/` } },
 };
 
 export default function CountriesIndexPage() {

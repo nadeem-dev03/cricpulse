@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { TeamCard } from "@/components/SectionCards";
 import { getAllArticles } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { JsonLd, collectionPageJsonLd, itemListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: `Cricket Teams — Squads, History & Honours`,
   description:
     "Team pages with squads, history, home grounds and honours for international sides and T20 league franchises.",
-  alternates: { canonical: `${SITE.url}/teams/` },
+  alternates: { canonical: `${SITE.url}/teams/`, languages: { en: `${SITE.url}/teams/`, "x-default": `${SITE.url}/teams/` } },
 };
 
 export default function TeamsIndexPage() {
@@ -20,6 +21,8 @@ export default function TeamsIndexPage() {
   );
   return (
     <div>
+      <JsonLd data={collectionPageJsonLd("Cricket Teams", SITE.url + "/teams/", "Team pages with squads, history, home grounds and honours.", teams.map((a) => ({ name: a.title, url: SITE.url + "/teams/" + a.slug + "/" })))} />
+      <JsonLd data={itemListJsonLd(teams.map((a) => ({ name: a.title, url: SITE.url + "/teams/" + a.slug + "/" })), "Cricket Teams")} />
       {/* Section hero */}
       <section className="bg-navy-900 text-white">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
