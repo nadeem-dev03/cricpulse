@@ -50,16 +50,6 @@ npm run build      # static export into out/
 - **Direct way:** add a Markdown file under `content/<type>/` following
   [CONTENT_GUIDE.md](CONTENT_GUIDE.md), commit, and push to `main`.
 
-## Changelog
-
-### 2026-12-27 — SEO, schema & internal linking
-
-- Added ItemList, CollectionPage, SportsOrganization, ProfilePage/Person and SportsTeam JSON-LD helpers; enriched NewsArticle (keywords, articleSection, speakable, isAccessibleForFree) and Organization (contactPoint, areaServed, knowsAbout).
-- Cross-type related content (news, matches, players, teams, guides, records) scored by shared tags, same competition, then recency; article pages show 6 related items and an Explore internal-links section.
-- League, country, competition-hub and index pages emit CollectionPage/ItemList (plus SportsOrganization/SportsTeam where applicable); league pages add Open Graph/Twitter metadata.
-- Hreflang alternates (en + x-default) on all pages and content-language en in the root layout.
-- Robots explicitly allows GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Applebot-Extended and CCBot; llms.txt lists all 31 leagues/tournaments and 21 countries.
-
 ## Domain status (9 December 2026)
 
 - `cricpulse.com` is **taken** (registered at GoDaddy).
@@ -342,3 +332,19 @@ npm run build      # static export into out/
   rain-hit Boxing Day at the MCG (Australia 81/3 at tea) (news,
   featured) + banner SVG. No completed match since the previous run
   (Christmas Day), so no new match report / scores card.
+
+- **SEO/AEO/GEO upgrade (27 Dec 2026):** SportsOrganization schema on all
+  league pages (teams as members), ProfilePage/Person on player pages,
+  SportsTeam on team + country pages, CollectionPage + ItemList on all
+  index/hub pages, NewsArticle keywords/section/speakable, Organization
+  knowsAbout + contactPoint + areaServed Worldwide, hreflang en/x-default
+  sitewide, robots.txt explicit AI-crawler allow (GPTBot, ClaudeBot,
+  PerplexityBot, Google-Extended), llms.txt expanded to all 31 leagues/
+  tournaments + 21 countries, cross-type related stories (tag-scored
+  news/match/player/team/guide/record) + Explore hub links on articles.
+  Sitemaps resubmitted in GSC + Bing.
+- **Daily news (28 Dec 2026):** India 259/6 beat Sri Lanka 242 by 17
+  runs in 3rd T20I Pune (27 Dec), record 39 sixes, 3-0 sweep (news,
+  featured) + banner SVG; match reports: India vs Sri Lanka 3rd T20I
+  Pune; Sydney Thunder 176/7 beat Melbourne Renegades 141 by 35 runs
+  in BBL (27 Dec, Bancroft retired out).
