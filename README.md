@@ -348,3 +348,8 @@ npm run build      # static export into out/
   featured) + banner SVG; match reports: India vs Sri Lanka 3rd T20I
   Pune; Sydney Thunder 176/7 beat Melbourne Renegades 141 by 35 runs
   in BBL (27 Dec, Bancroft retired out).
+- **Daily news (29 Dec 2026):** Tom Blundell 112, first New Zealander
+  with three Test centuries in Australia, NZ 374 lead Australia 228
+  by 146 in Boxing Day Test at MCG (news, featured) + banner SVG;
+  match report: Brisbane Heat 198/8 beat Adelaide Strikers 195/6 by
+  3 runs in BBL at Gabba (28 Dec, Jacobs 58, Chapman 79*).
