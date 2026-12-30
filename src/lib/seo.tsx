@@ -1,6 +1,14 @@
 import { SITE } from "@/lib/site";
 import { LEAGUES } from "@/data/leagues";
 
+/** Google structured data needs full ISO datetime; content dates are date-only. */
+export function isoDateTime(d?: string): string | undefined {
+  if (!d) return undefined;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(d)) return `${d}T00:00:00+00:00`;
+  const t = Date.parse(d);
+  return Number.isNaN(t) ? undefined : new Date(t).toISOString();
+}
+
 export function alternatesFor(url: string) {
   return { canonical: url, languages: { en: url, "x-default": url } };
 }
@@ -64,8 +72,8 @@ export function newsArticleJsonLd(a: {
     "@type": "NewsArticle",
     headline: a.title,
     description: a.excerpt,
-    datePublished: a.date,
-    dateModified: a.updated ?? a.date,
+    datePublished: isoDateTime(a.date),
+    dateModified: isoDateTime(a.updated ?? a.date),
     author: { "@type": "Organization", name: a.author, url: `${SITE.url}/about/` },
     publisher: {
       "@type": "NewsMediaOrganization",
@@ -156,8 +164,8 @@ export function personJsonLd(player: {
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     url: player.url,
-    ...(player.date ? { datePublished: player.date } : {}),
-    ...((player.updated ?? player.date) ? { dateModified: player.updated ?? player.date } : {}),
+    ...(isoDateTime(player.date) ? { datePublished: isoDateTime(player.date) } : {}),
+    ...(isoDateTime(player.updated ?? player.date) ? { dateModified: isoDateTime(player.updated ?? player.date) } : {}),
     inLanguage: "en",
     mainEntity: {
       "@type": "Person",
