@@ -353,3 +353,9 @@ npm run build      # static export into out/
   by 146 in Boxing Day Test at MCG (news, featured) + banner SVG;
   match report: Brisbane Heat 198/8 beat Adelaide Strikers 195/6 by
   3 runs in BBL at Gabba (28 Dec, Jacobs 58, Chapman 79*).
+- **Daily news (30 Dec 2026):** Nathan Smith 6-77 bowled Australia out
+  for 346 on day five of Boxing Day Test at MCG, NZ chasing 201 (27/1
+  at tea) to seal first series win in Australia in 41 years (news,
+  featured) + banner SVG; match report: Melbourne Stars 204/4 beat
+  Hobart Hurricanes 142 by 62 runs in BBL at Bellerive Oval (29 Dec,
+  Spoors 38* and 3-19, Stars top of ladder).
