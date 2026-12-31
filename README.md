@@ -359,3 +359,10 @@ npm run build      # static export into out/
   featured) + banner SVG; match report: Melbourne Stars 204/4 beat
   Hobart Hurricanes 142 by 62 runs in BBL at Bellerive Oval (29 Dec,
   Spoors 38* and 3-19, Stars top of ladder).
+- **Daily news (31 Dec 2026):** New Zealand Cricket dismisses viral
+  MCG ball-tampering claims over Devon Conway / Nathan Smith clip —
+  "just a low five", no object exchanged; NZ 1-0 up, Sydney decider
+  from 4 Jan (news, featured) + banner SVG; match report: Sydney
+  Thunder 195/7 beat Perth Scorchers 112 by 83 runs in BBL at Perth
+  Stadium (30 Dec, Gilkes 99 off 60, Ferguson 3-16, Andrews 3-28 —
+  Scorchers' heaviest BBL defeat by runs) + player-card SVG.
