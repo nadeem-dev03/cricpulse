@@ -366,3 +366,9 @@ npm run build      # static export into out/
   Thunder 195/7 beat Perth Scorchers 112 by 83 runs in BBL at Perth
   Stadium (30 Dec, Gilkes 99 off 60, Ferguson 3-16, Andrews 3-28 —
   Scorchers' heaviest BBL defeat by runs) + player-card SVG.
+- **Daily news (1 Jan 2027):** Ben Stokes 59 and 3-28, Haris Rauf
+  4-17 as Adelaide Strikers 167/5 beat Melbourne Stars 103 by 64
+  runs at Adelaide Oval on New Year's Eve (31 Dec) to go top of
+  the BBL table (news, featured) + player-card SVG; match report:
+  Adelaide Strikers vs Melbourne Stars, same result, for the
+  scores-page result card.
