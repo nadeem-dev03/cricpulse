@@ -372,3 +372,13 @@ npm run build      # static export into out/
   the BBL table (news, featured) + player-card SVG; match report:
   Adelaide Strikers vs Melbourne Stars, same result, for the
   scores-page result card.
+- **Daily news (2 Jan 2027):** Saim Ayub 264* off 141 balls (18x4,
+  20x6) for Kingsmen Academy vs Ghani Glass in Karachi (1 Jan) —
+  highest List A score by a Pakistani, level with Rohit Sharma
+  joint-3rd all-time; team 537/4, Pakistan's highest 50-over total,
+  won by 335 runs (news, featured) + player-card SVG; match
+  reports: Sydney Sixers 164/5 beat Melbourne Renegades 163/9 by
+  1 run at MCG (Jordan 3-26, last-ball yorker) and Brisbane Heat
+  159/2 beat Hobart Hurricanes 155/7 by 8 wickets at Gabba
+  (Weibgen 76*, Heat top, Chaudhary knee injury), both 1 Jan BBL,
+  each with player-card SVG, for scores-page result cards.
